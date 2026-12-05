@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-05T13:00:44.329Z",
+  "generatedAt": "2026-12-05T21:15:47.274Z",
   "general_us": {
     "articles": [
+      {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "publishedAt": "2026-12-05T21:02:42.000Z",
+        "category": "general",
+        "zone": "us"
+      },
+      {
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+        "publishedAt": "2026-12-05T12:57:42.000Z",
+        "category": "general",
+        "zone": "us"
+      },
       {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
@@ -14,57 +36,35 @@
         "zone": "us"
       },
       {
-        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-        "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+        "title": "After the Burnham bounce, is this week the government's first wobble?",
+        "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-        "publishedAt": "2026-12-05T08:53:14.000Z",
+        "description": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+        "publishedAt": "2026-12-05T13:30:12.000Z",
         "category": "general",
         "zone": "us"
       },
       {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "title": "Two men die in Channel crossing after girl's death",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+        "publishedAt": "2026-12-05T18:59:11.000Z",
+        "category": "general",
+        "zone": "us"
+      },
+      {
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-        "publishedAt": "2026-12-05T11:46:11.000Z",
-        "category": "general",
-        "zone": "us"
-      },
-      {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-        "publishedAt": "2026-12-05T12:28:39.000Z",
-        "category": "general",
-        "zone": "us"
-      },
-      {
-        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-        "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-        "publishedAt": "2026-12-05T08:54:40.000Z",
-        "category": "general",
-        "zone": "us"
-      },
-      {
-        "title": "Meet the face behind a viral AI chatbot",
-        "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-        "publishedAt": "2026-12-05T06:56:25.000Z",
+        "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "publishedAt": "2026-12-05T20:30:55.000Z",
         "category": "general",
         "zone": "us"
       },
@@ -80,13 +80,13 @@
         "zone": "us"
       },
       {
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+        "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+        "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-        "publishedAt": "2026-12-04T19:02:19.000Z",
+        "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+        "publishedAt": "2026-12-05T06:02:51.000Z",
         "category": "general",
         "zone": "us"
       }
@@ -95,6 +95,28 @@
   "general_gb": {
     "articles": [
       {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "publishedAt": "2026-12-05T21:02:42.000Z",
+        "category": "general",
+        "zone": "gb"
+      },
+      {
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+        "publishedAt": "2026-12-05T12:57:42.000Z",
+        "category": "general",
+        "zone": "gb"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -106,57 +128,35 @@
         "zone": "gb"
       },
       {
-        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-        "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+        "title": "After the Burnham bounce, is this week the government's first wobble?",
+        "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-        "publishedAt": "2026-12-05T08:53:14.000Z",
+        "description": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+        "publishedAt": "2026-12-05T13:30:12.000Z",
         "category": "general",
         "zone": "gb"
       },
       {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "title": "Two men die in Channel crossing after girl's death",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+        "publishedAt": "2026-12-05T18:59:11.000Z",
+        "category": "general",
+        "zone": "gb"
+      },
+      {
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-        "publishedAt": "2026-12-05T11:46:11.000Z",
-        "category": "general",
-        "zone": "gb"
-      },
-      {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-        "publishedAt": "2026-12-05T12:28:39.000Z",
-        "category": "general",
-        "zone": "gb"
-      },
-      {
-        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-        "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-        "publishedAt": "2026-12-05T08:54:40.000Z",
-        "category": "general",
-        "zone": "gb"
-      },
-      {
-        "title": "Meet the face behind a viral AI chatbot",
-        "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-        "publishedAt": "2026-12-05T06:56:25.000Z",
+        "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "publishedAt": "2026-12-05T20:30:55.000Z",
         "category": "general",
         "zone": "gb"
       },
@@ -172,13 +172,13 @@
         "zone": "gb"
       },
       {
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+        "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+        "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-        "publishedAt": "2026-12-04T19:02:19.000Z",
+        "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+        "publishedAt": "2026-12-05T06:02:51.000Z",
         "category": "general",
         "zone": "gb"
       }
@@ -187,6 +187,28 @@
   "general_in": {
     "articles": [
       {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "publishedAt": "2026-12-05T21:02:42.000Z",
+        "category": "general",
+        "zone": "in"
+      },
+      {
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+        "publishedAt": "2026-12-05T12:57:42.000Z",
+        "category": "general",
+        "zone": "in"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -198,57 +220,35 @@
         "zone": "in"
       },
       {
-        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-        "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+        "title": "After the Burnham bounce, is this week the government's first wobble?",
+        "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-        "publishedAt": "2026-12-05T08:53:14.000Z",
+        "description": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+        "publishedAt": "2026-12-05T13:30:12.000Z",
         "category": "general",
         "zone": "in"
       },
       {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "title": "Two men die in Channel crossing after girl's death",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+        "publishedAt": "2026-12-05T18:59:11.000Z",
+        "category": "general",
+        "zone": "in"
+      },
+      {
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-        "publishedAt": "2026-12-05T11:46:11.000Z",
-        "category": "general",
-        "zone": "in"
-      },
-      {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-        "publishedAt": "2026-12-05T12:28:39.000Z",
-        "category": "general",
-        "zone": "in"
-      },
-      {
-        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-        "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-        "publishedAt": "2026-12-05T08:54:40.000Z",
-        "category": "general",
-        "zone": "in"
-      },
-      {
-        "title": "Meet the face behind a viral AI chatbot",
-        "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-        "publishedAt": "2026-12-05T06:56:25.000Z",
+        "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "publishedAt": "2026-12-05T20:30:55.000Z",
         "category": "general",
         "zone": "in"
       },
@@ -264,13 +264,13 @@
         "zone": "in"
       },
       {
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+        "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+        "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-        "publishedAt": "2026-12-04T19:02:19.000Z",
+        "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+        "publishedAt": "2026-12-05T06:02:51.000Z",
         "category": "general",
         "zone": "in"
       }
@@ -279,6 +279,28 @@
   "general_au": {
     "articles": [
       {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "publishedAt": "2026-12-05T21:02:42.000Z",
+        "category": "general",
+        "zone": "au"
+      },
+      {
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+        "publishedAt": "2026-12-05T12:57:42.000Z",
+        "category": "general",
+        "zone": "au"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -290,57 +312,35 @@
         "zone": "au"
       },
       {
-        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-        "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+        "title": "After the Burnham bounce, is this week the government's first wobble?",
+        "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-        "publishedAt": "2026-12-05T08:53:14.000Z",
+        "description": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+        "publishedAt": "2026-12-05T13:30:12.000Z",
         "category": "general",
         "zone": "au"
       },
       {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "title": "Two men die in Channel crossing after girl's death",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+        "publishedAt": "2026-12-05T18:59:11.000Z",
+        "category": "general",
+        "zone": "au"
+      },
+      {
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-        "publishedAt": "2026-12-05T11:46:11.000Z",
-        "category": "general",
-        "zone": "au"
-      },
-      {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-        "publishedAt": "2026-12-05T12:28:39.000Z",
-        "category": "general",
-        "zone": "au"
-      },
-      {
-        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-        "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-        "publishedAt": "2026-12-05T08:54:40.000Z",
-        "category": "general",
-        "zone": "au"
-      },
-      {
-        "title": "Meet the face behind a viral AI chatbot",
-        "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-        "publishedAt": "2026-12-05T06:56:25.000Z",
+        "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "publishedAt": "2026-12-05T20:30:55.000Z",
         "category": "general",
         "zone": "au"
       },
@@ -356,13 +356,13 @@
         "zone": "au"
       },
       {
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+        "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+        "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-        "publishedAt": "2026-12-04T19:02:19.000Z",
+        "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+        "publishedAt": "2026-12-05T06:02:51.000Z",
         "category": "general",
         "zone": "au"
       }
@@ -371,6 +371,28 @@
   "general_ca": {
     "articles": [
       {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+        "publishedAt": "2026-12-05T21:02:42.000Z",
+        "category": "general",
+        "zone": "ca"
+      },
+      {
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+        "publishedAt": "2026-12-05T12:57:42.000Z",
+        "category": "general",
+        "zone": "ca"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -382,57 +404,35 @@
         "zone": "ca"
       },
       {
-        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-        "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+        "title": "After the Burnham bounce, is this week the government's first wobble?",
+        "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-        "publishedAt": "2026-12-05T08:53:14.000Z",
+        "description": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+        "publishedAt": "2026-12-05T13:30:12.000Z",
         "category": "general",
         "zone": "ca"
       },
       {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "title": "Two men die in Channel crossing after girl's death",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+        "publishedAt": "2026-12-05T18:59:11.000Z",
+        "category": "general",
+        "zone": "ca"
+      },
+      {
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
         "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-        "publishedAt": "2026-12-05T11:46:11.000Z",
-        "category": "general",
-        "zone": "ca"
-      },
-      {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-        "publishedAt": "2026-12-05T12:28:39.000Z",
-        "category": "general",
-        "zone": "ca"
-      },
-      {
-        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-        "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-        "publishedAt": "2026-12-05T08:54:40.000Z",
-        "category": "general",
-        "zone": "ca"
-      },
-      {
-        "title": "Meet the face behind a viral AI chatbot",
-        "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-        "publishedAt": "2026-12-05T06:56:25.000Z",
+        "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "publishedAt": "2026-12-05T20:30:55.000Z",
         "category": "general",
         "zone": "ca"
       },
@@ -448,13 +448,13 @@
         "zone": "ca"
       },
       {
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+        "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+        "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-        "publishedAt": "2026-12-04T19:02:19.000Z",
+        "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+        "publishedAt": "2026-12-05T06:02:51.000Z",
         "category": "general",
         "zone": "ca"
       }
@@ -2303,90 +2303,90 @@
   "sports_us": {
     "articles": [
       {
-        "title": "Man Utd fans group tries to block team from leaving training ground",
+        "title": "Wiegman building England 2.0 as World Cup beckons",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+        "publishedAt": "2026-12-05T19:31:15.000Z",
+        "category": "sports",
+        "zone": "us"
+      },
+      {
+        "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+        "publishedAt": "2026-12-05T18:09:12.000Z",
+        "category": "sports",
+        "zone": "us"
+      },
+      {
+        "title": "Trump beats Chang to reach third UK final in a row",
+        "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
+        "publishedAt": "2026-12-05T17:58:03.000Z",
+        "category": "sports",
+        "zone": "us"
+      },
+      {
+        "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
         "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
-        "publishedAt": "2026-12-05T12:54:09.000Z",
+        "description": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+        "publishedAt": "2026-12-05T19:27:35.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Bare-knuckle boxer dies after collapsing during fight",
-        "url": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
+        "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
-        "publishedAt": "2026-12-05T12:10:47.000Z",
+        "description": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+        "publishedAt": "2026-12-05T20:17:11.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Bancroft in Test contention despite Cummins issues",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+        "title": "Leicester put five past non-league Dover to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-        "publishedAt": "2026-12-05T08:29:27.000Z",
+        "description": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T20:10:12.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Rees-Zammit adds to Wales' Six Nations injury worry",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
+        "title": "York put six past Carlisle to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Wales have early Six Nations injury concerns after Bristol wing Louis Rees-Zammit and Ospreys scrum-half Reuben Morgan-Williams limp off.",
-        "publishedAt": "2026-12-05T10:27:55.000Z",
+        "description": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+        "publishedAt": "2026-12-05T18:31:23.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+        "title": "Former Stockport County player Stokes  hits double to send Reading through",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-        "publishedAt": "2026-12-05T06:47:58.000Z",
-        "category": "sports",
-        "zone": "us"
-      },
-      {
-        "title": "McIlroy nine shots off lead at Australian Open",
-        "url": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rory McIlroy says he is unlikely to win the Australian Open after losing more ground to Joaquin Niemann.",
-        "publishedAt": "2026-12-05T08:56:19.000Z",
-        "category": "sports",
-        "zone": "us"
-      },
-      {
-        "title": "Toone's England comeback a show of character",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-        "publishedAt": "2026-12-05T08:00:37.000Z",
-        "category": "sports",
-        "zone": "us"
-      },
-      {
-        "title": "Wales eyeing history again in World Cup bid",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
-        "publishedAt": "2026-12-05T10:06:03.000Z",
+        "description": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T17:30:38.000Z",
         "category": "sports",
         "zone": "us"
       }
@@ -2395,90 +2395,90 @@
   "sports_gb": {
     "articles": [
       {
-        "title": "Man Utd fans group tries to block team from leaving training ground",
+        "title": "Wiegman building England 2.0 as World Cup beckons",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+        "publishedAt": "2026-12-05T19:31:15.000Z",
+        "category": "sports",
+        "zone": "gb"
+      },
+      {
+        "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+        "publishedAt": "2026-12-05T18:09:12.000Z",
+        "category": "sports",
+        "zone": "gb"
+      },
+      {
+        "title": "Trump beats Chang to reach third UK final in a row",
+        "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
+        "publishedAt": "2026-12-05T17:58:03.000Z",
+        "category": "sports",
+        "zone": "gb"
+      },
+      {
+        "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
         "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
-        "publishedAt": "2026-12-05T12:54:09.000Z",
+        "description": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+        "publishedAt": "2026-12-05T19:27:35.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Bare-knuckle boxer dies after collapsing during fight",
-        "url": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
+        "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
-        "publishedAt": "2026-12-05T12:10:47.000Z",
+        "description": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+        "publishedAt": "2026-12-05T20:17:11.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Bancroft in Test contention despite Cummins issues",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+        "title": "Leicester put five past non-league Dover to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-        "publishedAt": "2026-12-05T08:29:27.000Z",
+        "description": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T20:10:12.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Rees-Zammit adds to Wales' Six Nations injury worry",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
+        "title": "York put six past Carlisle to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Wales have early Six Nations injury concerns after Bristol wing Louis Rees-Zammit and Ospreys scrum-half Reuben Morgan-Williams limp off.",
-        "publishedAt": "2026-12-05T10:27:55.000Z",
+        "description": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+        "publishedAt": "2026-12-05T18:31:23.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+        "title": "Former Stockport County player Stokes  hits double to send Reading through",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-        "publishedAt": "2026-12-05T06:47:58.000Z",
-        "category": "sports",
-        "zone": "gb"
-      },
-      {
-        "title": "McIlroy nine shots off lead at Australian Open",
-        "url": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rory McIlroy says he is unlikely to win the Australian Open after losing more ground to Joaquin Niemann.",
-        "publishedAt": "2026-12-05T08:56:19.000Z",
-        "category": "sports",
-        "zone": "gb"
-      },
-      {
-        "title": "Toone's England comeback a show of character",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-        "publishedAt": "2026-12-05T08:00:37.000Z",
-        "category": "sports",
-        "zone": "gb"
-      },
-      {
-        "title": "Wales eyeing history again in World Cup bid",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
-        "publishedAt": "2026-12-05T10:06:03.000Z",
+        "description": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T17:30:38.000Z",
         "category": "sports",
         "zone": "gb"
       }
@@ -2487,90 +2487,90 @@
   "sports_in": {
     "articles": [
       {
-        "title": "Man Utd fans group tries to block team from leaving training ground",
+        "title": "Wiegman building England 2.0 as World Cup beckons",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+        "publishedAt": "2026-12-05T19:31:15.000Z",
+        "category": "sports",
+        "zone": "in"
+      },
+      {
+        "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+        "publishedAt": "2026-12-05T18:09:12.000Z",
+        "category": "sports",
+        "zone": "in"
+      },
+      {
+        "title": "Trump beats Chang to reach third UK final in a row",
+        "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
+        "publishedAt": "2026-12-05T17:58:03.000Z",
+        "category": "sports",
+        "zone": "in"
+      },
+      {
+        "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
         "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
-        "publishedAt": "2026-12-05T12:54:09.000Z",
+        "description": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+        "publishedAt": "2026-12-05T19:27:35.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Bare-knuckle boxer dies after collapsing during fight",
-        "url": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
+        "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
-        "publishedAt": "2026-12-05T12:10:47.000Z",
+        "description": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+        "publishedAt": "2026-12-05T20:17:11.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Bancroft in Test contention despite Cummins issues",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+        "title": "Leicester put five past non-league Dover to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-        "publishedAt": "2026-12-05T08:29:27.000Z",
+        "description": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T20:10:12.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Rees-Zammit adds to Wales' Six Nations injury worry",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
+        "title": "York put six past Carlisle to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Wales have early Six Nations injury concerns after Bristol wing Louis Rees-Zammit and Ospreys scrum-half Reuben Morgan-Williams limp off.",
-        "publishedAt": "2026-12-05T10:27:55.000Z",
+        "description": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+        "publishedAt": "2026-12-05T18:31:23.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+        "title": "Former Stockport County player Stokes  hits double to send Reading through",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-        "publishedAt": "2026-12-05T06:47:58.000Z",
-        "category": "sports",
-        "zone": "in"
-      },
-      {
-        "title": "McIlroy nine shots off lead at Australian Open",
-        "url": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rory McIlroy says he is unlikely to win the Australian Open after losing more ground to Joaquin Niemann.",
-        "publishedAt": "2026-12-05T08:56:19.000Z",
-        "category": "sports",
-        "zone": "in"
-      },
-      {
-        "title": "Toone's England comeback a show of character",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-        "publishedAt": "2026-12-05T08:00:37.000Z",
-        "category": "sports",
-        "zone": "in"
-      },
-      {
-        "title": "Wales eyeing history again in World Cup bid",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
-        "publishedAt": "2026-12-05T10:06:03.000Z",
+        "description": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T17:30:38.000Z",
         "category": "sports",
         "zone": "in"
       }
@@ -2579,90 +2579,90 @@
   "sports_au": {
     "articles": [
       {
-        "title": "Man Utd fans group tries to block team from leaving training ground",
+        "title": "Wiegman building England 2.0 as World Cup beckons",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+        "publishedAt": "2026-12-05T19:31:15.000Z",
+        "category": "sports",
+        "zone": "au"
+      },
+      {
+        "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+        "publishedAt": "2026-12-05T18:09:12.000Z",
+        "category": "sports",
+        "zone": "au"
+      },
+      {
+        "title": "Trump beats Chang to reach third UK final in a row",
+        "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
+        "publishedAt": "2026-12-05T17:58:03.000Z",
+        "category": "sports",
+        "zone": "au"
+      },
+      {
+        "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
         "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
-        "publishedAt": "2026-12-05T12:54:09.000Z",
+        "description": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+        "publishedAt": "2026-12-05T19:27:35.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Bare-knuckle boxer dies after collapsing during fight",
-        "url": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
+        "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
-        "publishedAt": "2026-12-05T12:10:47.000Z",
+        "description": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+        "publishedAt": "2026-12-05T20:17:11.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Bancroft in Test contention despite Cummins issues",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+        "title": "Leicester put five past non-league Dover to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-        "publishedAt": "2026-12-05T08:29:27.000Z",
+        "description": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T20:10:12.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Rees-Zammit adds to Wales' Six Nations injury worry",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
+        "title": "York put six past Carlisle to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Wales have early Six Nations injury concerns after Bristol wing Louis Rees-Zammit and Ospreys scrum-half Reuben Morgan-Williams limp off.",
-        "publishedAt": "2026-12-05T10:27:55.000Z",
+        "description": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+        "publishedAt": "2026-12-05T18:31:23.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+        "title": "Former Stockport County player Stokes  hits double to send Reading through",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-        "publishedAt": "2026-12-05T06:47:58.000Z",
-        "category": "sports",
-        "zone": "au"
-      },
-      {
-        "title": "McIlroy nine shots off lead at Australian Open",
-        "url": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rory McIlroy says he is unlikely to win the Australian Open after losing more ground to Joaquin Niemann.",
-        "publishedAt": "2026-12-05T08:56:19.000Z",
-        "category": "sports",
-        "zone": "au"
-      },
-      {
-        "title": "Toone's England comeback a show of character",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-        "publishedAt": "2026-12-05T08:00:37.000Z",
-        "category": "sports",
-        "zone": "au"
-      },
-      {
-        "title": "Wales eyeing history again in World Cup bid",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
-        "publishedAt": "2026-12-05T10:06:03.000Z",
+        "description": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T17:30:38.000Z",
         "category": "sports",
         "zone": "au"
       }
@@ -2671,90 +2671,90 @@
   "sports_ca": {
     "articles": [
       {
-        "title": "Man Utd fans group tries to block team from leaving training ground",
+        "title": "Wiegman building England 2.0 as World Cup beckons",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+        "publishedAt": "2026-12-05T19:31:15.000Z",
+        "category": "sports",
+        "zone": "ca"
+      },
+      {
+        "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+        "publishedAt": "2026-12-05T18:09:12.000Z",
+        "category": "sports",
+        "zone": "ca"
+      },
+      {
+        "title": "Trump beats Chang to reach third UK final in a row",
+        "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
+        "publishedAt": "2026-12-05T17:58:03.000Z",
+        "category": "sports",
+        "zone": "ca"
+      },
+      {
+        "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
         "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
-        "publishedAt": "2026-12-05T12:54:09.000Z",
+        "description": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
+        "publishedAt": "2026-12-05T19:27:35.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Bare-knuckle boxer dies after collapsing during fight",
-        "url": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
+        "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
-        "publishedAt": "2026-12-05T12:10:47.000Z",
+        "description": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+        "publishedAt": "2026-12-05T20:17:11.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Bancroft in Test contention despite Cummins issues",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+        "title": "Leicester put five past non-league Dover to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-        "publishedAt": "2026-12-05T08:29:27.000Z",
+        "description": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T20:10:12.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Rees-Zammit adds to Wales' Six Nations injury worry",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
+        "title": "York put six past Carlisle to reach third round",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Wales have early Six Nations injury concerns after Bristol wing Louis Rees-Zammit and Ospreys scrum-half Reuben Morgan-Williams limp off.",
-        "publishedAt": "2026-12-05T10:27:55.000Z",
+        "description": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+        "publishedAt": "2026-12-05T18:31:23.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+        "title": "Former Stockport County player Stokes  hits double to send Reading through",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-        "publishedAt": "2026-12-05T06:47:58.000Z",
-        "category": "sports",
-        "zone": "ca"
-      },
-      {
-        "title": "McIlroy nine shots off lead at Australian Open",
-        "url": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rory McIlroy says he is unlikely to win the Australian Open after losing more ground to Joaquin Niemann.",
-        "publishedAt": "2026-12-05T08:56:19.000Z",
-        "category": "sports",
-        "zone": "ca"
-      },
-      {
-        "title": "Toone's England comeback a show of character",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-        "publishedAt": "2026-12-05T08:00:37.000Z",
-        "category": "sports",
-        "zone": "ca"
-      },
-      {
-        "title": "Wales eyeing history again in World Cup bid",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
-        "publishedAt": "2026-12-05T10:06:03.000Z",
+        "description": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
+        "publishedAt": "2026-12-05T17:30:38.000Z",
         "category": "sports",
         "zone": "ca"
       }
@@ -2763,6 +2763,17 @@
   "technology_us": {
     "articles": [
       {
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+        "publishedAt": "2026-12-05T20:56:26.000Z",
+        "category": "technology",
+        "zone": "us"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2836,17 +2847,6 @@
         },
         "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
         "publishedAt": "2026-12-04T12:41:08.000Z",
-        "category": "technology",
-        "zone": "us"
-      },
-      {
-        "title": "Game companies told to do more to protect children from loot boxes",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The government says agreements with game companies are not working, but stops short of legislation.",
-        "publishedAt": "2026-12-04T10:31:29.000Z",
         "category": "technology",
         "zone": "us"
       }
@@ -2855,6 +2855,17 @@
   "technology_gb": {
     "articles": [
       {
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+        "publishedAt": "2026-12-05T20:56:26.000Z",
+        "category": "technology",
+        "zone": "gb"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2928,17 +2939,6 @@
         },
         "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
         "publishedAt": "2026-12-04T12:41:08.000Z",
-        "category": "technology",
-        "zone": "gb"
-      },
-      {
-        "title": "Game companies told to do more to protect children from loot boxes",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The government says agreements with game companies are not working, but stops short of legislation.",
-        "publishedAt": "2026-12-04T10:31:29.000Z",
         "category": "technology",
         "zone": "gb"
       }
@@ -2947,6 +2947,17 @@
   "technology_in": {
     "articles": [
       {
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+        "publishedAt": "2026-12-05T20:56:26.000Z",
+        "category": "technology",
+        "zone": "in"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -3020,17 +3031,6 @@
         },
         "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
         "publishedAt": "2026-12-04T12:41:08.000Z",
-        "category": "technology",
-        "zone": "in"
-      },
-      {
-        "title": "Game companies told to do more to protect children from loot boxes",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The government says agreements with game companies are not working, but stops short of legislation.",
-        "publishedAt": "2026-12-04T10:31:29.000Z",
         "category": "technology",
         "zone": "in"
       }
@@ -3039,6 +3039,17 @@
   "technology_au": {
     "articles": [
       {
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+        "publishedAt": "2026-12-05T20:56:26.000Z",
+        "category": "technology",
+        "zone": "au"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -3112,17 +3123,6 @@
         },
         "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
         "publishedAt": "2026-12-04T12:41:08.000Z",
-        "category": "technology",
-        "zone": "au"
-      },
-      {
-        "title": "Game companies told to do more to protect children from loot boxes",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The government says agreements with game companies are not working, but stops short of legislation.",
-        "publishedAt": "2026-12-04T10:31:29.000Z",
         "category": "technology",
         "zone": "au"
       }
@@ -3131,6 +3131,17 @@
   "technology_ca": {
     "articles": [
       {
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+        "publishedAt": "2026-12-05T20:56:26.000Z",
+        "category": "technology",
+        "zone": "ca"
+      },
+      {
         "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
         "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -3204,17 +3215,6 @@
         },
         "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
         "publishedAt": "2026-12-04T12:41:08.000Z",
-        "category": "technology",
-        "zone": "ca"
-      },
-      {
-        "title": "Game companies told to do more to protect children from loot boxes",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The government says agreements with game companies are not working, but stops short of legislation.",
-        "publishedAt": "2026-12-04T10:31:29.000Z",
         "category": "technology",
         "zone": "ca"
       }
