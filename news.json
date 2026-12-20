@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:58:32.750Z",
+  "generatedAt": "2026-12-20T19:55:10.756Z",
   "general_us": {
     "articles": [
       {
@@ -9,7 +9,18 @@
           "name": "RSS Feed"
         },
         "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-        "publishedAt": "2026-12-20T14:38:23.000Z",
+        "publishedAt": "2026-12-20T17:57:08.000Z",
+        "category": "general",
+        "zone": "us"
+      },
+      {
+        "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+        "publishedAt": "2026-12-20T16:23:27.000Z",
         "category": "general",
         "zone": "us"
       },
@@ -20,18 +31,7 @@
           "name": "RSS Feed"
         },
         "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-        "publishedAt": "2026-12-20T11:56:22.000Z",
-        "category": "general",
-        "zone": "us"
-      },
-      {
-        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "publishedAt": "2026-12-20T19:08:49.000Z",
         "category": "general",
         "zone": "us"
       },
@@ -58,6 +58,28 @@
         "zone": "us"
       },
       {
+        "title": "Snow is on the way - but will it last until Christmas?",
+        "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself",
+        "publishedAt": "2026-12-20T13:34:53.000Z",
+        "category": "general",
+        "zone": "us"
+      },
+      {
+        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "category": "general",
+        "zone": "us"
+      },
+      {
         "title": "Maldives says it has documents showing historic claim to Chagos Islands",
         "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -65,28 +87,6 @@
         },
         "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
         "publishedAt": "2026-12-20T13:11:23.000Z",
-        "category": "general",
-        "zone": "us"
-      },
-      {
-        "title": "Root leads England to statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
-        "category": "general",
-        "zone": "us"
-      },
-      {
-        "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-        "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-        "publishedAt": "2026-12-20T00:49:44.000Z",
         "category": "general",
         "zone": "us"
       }
@@ -101,7 +101,18 @@
           "name": "RSS Feed"
         },
         "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-        "publishedAt": "2026-12-20T14:38:23.000Z",
+        "publishedAt": "2026-12-20T17:57:08.000Z",
+        "category": "general",
+        "zone": "gb"
+      },
+      {
+        "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+        "publishedAt": "2026-12-20T16:23:27.000Z",
         "category": "general",
         "zone": "gb"
       },
@@ -112,18 +123,7 @@
           "name": "RSS Feed"
         },
         "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-        "publishedAt": "2026-12-20T11:56:22.000Z",
-        "category": "general",
-        "zone": "gb"
-      },
-      {
-        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "publishedAt": "2026-12-20T19:08:49.000Z",
         "category": "general",
         "zone": "gb"
       },
@@ -150,6 +150,28 @@
         "zone": "gb"
       },
       {
+        "title": "Snow is on the way - but will it last until Christmas?",
+        "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself",
+        "publishedAt": "2026-12-20T13:34:53.000Z",
+        "category": "general",
+        "zone": "gb"
+      },
+      {
+        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "category": "general",
+        "zone": "gb"
+      },
+      {
         "title": "Maldives says it has documents showing historic claim to Chagos Islands",
         "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -157,28 +179,6 @@
         },
         "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
         "publishedAt": "2026-12-20T13:11:23.000Z",
-        "category": "general",
-        "zone": "gb"
-      },
-      {
-        "title": "Root leads England to statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
-        "category": "general",
-        "zone": "gb"
-      },
-      {
-        "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-        "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-        "publishedAt": "2026-12-20T00:49:44.000Z",
         "category": "general",
         "zone": "gb"
       }
@@ -193,7 +193,18 @@
           "name": "RSS Feed"
         },
         "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-        "publishedAt": "2026-12-20T14:38:23.000Z",
+        "publishedAt": "2026-12-20T17:57:08.000Z",
+        "category": "general",
+        "zone": "in"
+      },
+      {
+        "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+        "publishedAt": "2026-12-20T16:23:27.000Z",
         "category": "general",
         "zone": "in"
       },
@@ -204,18 +215,7 @@
           "name": "RSS Feed"
         },
         "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-        "publishedAt": "2026-12-20T11:56:22.000Z",
-        "category": "general",
-        "zone": "in"
-      },
-      {
-        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "publishedAt": "2026-12-20T19:08:49.000Z",
         "category": "general",
         "zone": "in"
       },
@@ -242,6 +242,28 @@
         "zone": "in"
       },
       {
+        "title": "Snow is on the way - but will it last until Christmas?",
+        "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself",
+        "publishedAt": "2026-12-20T13:34:53.000Z",
+        "category": "general",
+        "zone": "in"
+      },
+      {
+        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "category": "general",
+        "zone": "in"
+      },
+      {
         "title": "Maldives says it has documents showing historic claim to Chagos Islands",
         "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -249,28 +271,6 @@
         },
         "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
         "publishedAt": "2026-12-20T13:11:23.000Z",
-        "category": "general",
-        "zone": "in"
-      },
-      {
-        "title": "Root leads England to statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
-        "category": "general",
-        "zone": "in"
-      },
-      {
-        "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-        "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-        "publishedAt": "2026-12-20T00:49:44.000Z",
         "category": "general",
         "zone": "in"
       }
@@ -285,7 +285,18 @@
           "name": "RSS Feed"
         },
         "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-        "publishedAt": "2026-12-20T14:38:23.000Z",
+        "publishedAt": "2026-12-20T17:57:08.000Z",
+        "category": "general",
+        "zone": "au"
+      },
+      {
+        "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+        "publishedAt": "2026-12-20T16:23:27.000Z",
         "category": "general",
         "zone": "au"
       },
@@ -296,18 +307,7 @@
           "name": "RSS Feed"
         },
         "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-        "publishedAt": "2026-12-20T11:56:22.000Z",
-        "category": "general",
-        "zone": "au"
-      },
-      {
-        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "publishedAt": "2026-12-20T19:08:49.000Z",
         "category": "general",
         "zone": "au"
       },
@@ -334,6 +334,28 @@
         "zone": "au"
       },
       {
+        "title": "Snow is on the way - but will it last until Christmas?",
+        "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself",
+        "publishedAt": "2026-12-20T13:34:53.000Z",
+        "category": "general",
+        "zone": "au"
+      },
+      {
+        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "category": "general",
+        "zone": "au"
+      },
+      {
         "title": "Maldives says it has documents showing historic claim to Chagos Islands",
         "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -341,28 +363,6 @@
         },
         "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
         "publishedAt": "2026-12-20T13:11:23.000Z",
-        "category": "general",
-        "zone": "au"
-      },
-      {
-        "title": "Root leads England to statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
-        "category": "general",
-        "zone": "au"
-      },
-      {
-        "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-        "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-        "publishedAt": "2026-12-20T00:49:44.000Z",
         "category": "general",
         "zone": "au"
       }
@@ -377,7 +377,18 @@
           "name": "RSS Feed"
         },
         "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-        "publishedAt": "2026-12-20T14:38:23.000Z",
+        "publishedAt": "2026-12-20T17:57:08.000Z",
+        "category": "general",
+        "zone": "ca"
+      },
+      {
+        "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+        "publishedAt": "2026-12-20T16:23:27.000Z",
         "category": "general",
         "zone": "ca"
       },
@@ -388,18 +399,7 @@
           "name": "RSS Feed"
         },
         "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-        "publishedAt": "2026-12-20T11:56:22.000Z",
-        "category": "general",
-        "zone": "ca"
-      },
-      {
-        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "publishedAt": "2026-12-20T19:08:49.000Z",
         "category": "general",
         "zone": "ca"
       },
@@ -426,6 +426,28 @@
         "zone": "ca"
       },
       {
+        "title": "Snow is on the way - but will it last until Christmas?",
+        "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself",
+        "publishedAt": "2026-12-20T13:34:53.000Z",
+        "category": "general",
+        "zone": "ca"
+      },
+      {
+        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+        "publishedAt": "2026-12-20T15:29:13.000Z",
+        "category": "general",
+        "zone": "ca"
+      },
+      {
         "title": "Maldives says it has documents showing historic claim to Chagos Islands",
         "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -433,28 +455,6 @@
         },
         "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
         "publishedAt": "2026-12-20T13:11:23.000Z",
-        "category": "general",
-        "zone": "ca"
-      },
-      {
-        "title": "Root leads England to statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
-        "category": "general",
-        "zone": "ca"
-      },
-      {
-        "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-        "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-        "publishedAt": "2026-12-20T00:49:44.000Z",
         "category": "general",
         "zone": "ca"
       }
@@ -1843,6 +1843,17 @@
   "science_us": {
     "articles": [
       {
+        "title": "Storm to cause 'problems with Christmas travel' in the US",
+        "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+        "publishedAt": "2026-12-20T18:20:30.000Z",
+        "category": "science",
+        "zone": "us"
+      },
+      {
         "title": "Discovering birdsong's secret language during my painful year",
         "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1916,17 +1927,6 @@
         },
         "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
         "publishedAt": "2026-12-17T16:38:34.000Z",
-        "category": "science",
-        "zone": "us"
-      },
-      {
-        "title": "Why it matters that 2026 will become UK's warmest year on record",
-        "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-        "publishedAt": "2026-12-17T11:41:37.000Z",
         "category": "science",
         "zone": "us"
       }
@@ -1935,6 +1935,17 @@
   "science_gb": {
     "articles": [
       {
+        "title": "Storm to cause 'problems with Christmas travel' in the US",
+        "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+        "publishedAt": "2026-12-20T18:20:30.000Z",
+        "category": "science",
+        "zone": "gb"
+      },
+      {
         "title": "Discovering birdsong's secret language during my painful year",
         "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2008,17 +2019,6 @@
         },
         "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
         "publishedAt": "2026-12-17T16:38:34.000Z",
-        "category": "science",
-        "zone": "gb"
-      },
-      {
-        "title": "Why it matters that 2026 will become UK's warmest year on record",
-        "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-        "publishedAt": "2026-12-17T11:41:37.000Z",
         "category": "science",
         "zone": "gb"
       }
@@ -2027,6 +2027,17 @@
   "science_in": {
     "articles": [
       {
+        "title": "Storm to cause 'problems with Christmas travel' in the US",
+        "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+        "publishedAt": "2026-12-20T18:20:30.000Z",
+        "category": "science",
+        "zone": "in"
+      },
+      {
         "title": "Discovering birdsong's secret language during my painful year",
         "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2100,17 +2111,6 @@
         },
         "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
         "publishedAt": "2026-12-17T16:38:34.000Z",
-        "category": "science",
-        "zone": "in"
-      },
-      {
-        "title": "Why it matters that 2026 will become UK's warmest year on record",
-        "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-        "publishedAt": "2026-12-17T11:41:37.000Z",
         "category": "science",
         "zone": "in"
       }
@@ -2119,6 +2119,17 @@
   "science_au": {
     "articles": [
       {
+        "title": "Storm to cause 'problems with Christmas travel' in the US",
+        "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+        "publishedAt": "2026-12-20T18:20:30.000Z",
+        "category": "science",
+        "zone": "au"
+      },
+      {
         "title": "Discovering birdsong's secret language during my painful year",
         "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2192,17 +2203,6 @@
         },
         "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
         "publishedAt": "2026-12-17T16:38:34.000Z",
-        "category": "science",
-        "zone": "au"
-      },
-      {
-        "title": "Why it matters that 2026 will become UK's warmest year on record",
-        "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-        "publishedAt": "2026-12-17T11:41:37.000Z",
         "category": "science",
         "zone": "au"
       }
@@ -2211,6 +2211,17 @@
   "science_ca": {
     "articles": [
       {
+        "title": "Storm to cause 'problems with Christmas travel' in the US",
+        "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+        "publishedAt": "2026-12-20T18:20:30.000Z",
+        "category": "science",
+        "zone": "ca"
+      },
+      {
         "title": "Discovering birdsong's secret language during my painful year",
         "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2286,107 +2297,96 @@
         "publishedAt": "2026-12-17T16:38:34.000Z",
         "category": "science",
         "zone": "ca"
-      },
-      {
-        "title": "Why it matters that 2026 will become UK's warmest year on record",
-        "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
-        "publishedAt": "2026-12-17T11:41:37.000Z",
-        "category": "science",
-        "zone": "ca"
       }
     ]
   },
   "sports_us": {
     "articles": [
       {
-        "title": "England begin Fleming era with statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T19:43:57.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Has Tribe created selection decision? SA-England player ratings",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+        "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
-        "publishedAt": "2026-12-20T15:04:09.000Z",
+        "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+        "publishedAt": "2026-12-20T18:53:52.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+        "title": "England still 'miles off' despite SA win - Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-        "publishedAt": "2026-12-20T06:37:35.000Z",
+        "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+        "publishedAt": "2026-12-20T17:47:56.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "New Zealand declare to set up thrilling finish v Australia",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+        "title": "Moyes questions desire as Everton's season continues to drift",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-        "publishedAt": "2026-12-20T09:05:24.000Z",
+        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+        "publishedAt": "2026-12-20T17:50:14.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+        "title": "Spurs make WSL strides as Man Utd seek forward power",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-        "publishedAt": "2026-12-19T20:17:15.000Z",
+        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+        "publishedAt": "2026-12-20T18:12:52.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-        "publishedAt": "2026-12-19T20:00:18.000Z",
+        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+        "publishedAt": "2026-12-20T18:28:51.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-        "publishedAt": "2026-12-19T20:00:34.000Z",
+        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
+        "publishedAt": "2026-12-20T19:13:16.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-        "publishedAt": "2026-12-19T20:00:31.000Z",
+        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
+        "publishedAt": "2026-12-20T18:43:07.000Z",
         "category": "sports",
         "zone": "us"
       }
@@ -2395,90 +2395,90 @@
   "sports_gb": {
     "articles": [
       {
-        "title": "England begin Fleming era with statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T19:43:57.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Has Tribe created selection decision? SA-England player ratings",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+        "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
-        "publishedAt": "2026-12-20T15:04:09.000Z",
+        "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+        "publishedAt": "2026-12-20T18:53:52.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+        "title": "England still 'miles off' despite SA win - Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-        "publishedAt": "2026-12-20T06:37:35.000Z",
+        "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+        "publishedAt": "2026-12-20T17:47:56.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "New Zealand declare to set up thrilling finish v Australia",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+        "title": "Moyes questions desire as Everton's season continues to drift",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-        "publishedAt": "2026-12-20T09:05:24.000Z",
+        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+        "publishedAt": "2026-12-20T17:50:14.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+        "title": "Spurs make WSL strides as Man Utd seek forward power",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-        "publishedAt": "2026-12-19T20:17:15.000Z",
+        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+        "publishedAt": "2026-12-20T18:12:52.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-        "publishedAt": "2026-12-19T20:00:18.000Z",
+        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+        "publishedAt": "2026-12-20T18:28:51.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-        "publishedAt": "2026-12-19T20:00:34.000Z",
+        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
+        "publishedAt": "2026-12-20T19:13:16.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-        "publishedAt": "2026-12-19T20:00:31.000Z",
+        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
+        "publishedAt": "2026-12-20T18:43:07.000Z",
         "category": "sports",
         "zone": "gb"
       }
@@ -2487,90 +2487,90 @@
   "sports_in": {
     "articles": [
       {
-        "title": "England begin Fleming era with statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T19:43:57.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Has Tribe created selection decision? SA-England player ratings",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+        "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
-        "publishedAt": "2026-12-20T15:04:09.000Z",
+        "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+        "publishedAt": "2026-12-20T18:53:52.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+        "title": "England still 'miles off' despite SA win - Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-        "publishedAt": "2026-12-20T06:37:35.000Z",
+        "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+        "publishedAt": "2026-12-20T17:47:56.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "New Zealand declare to set up thrilling finish v Australia",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+        "title": "Moyes questions desire as Everton's season continues to drift",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-        "publishedAt": "2026-12-20T09:05:24.000Z",
+        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+        "publishedAt": "2026-12-20T17:50:14.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+        "title": "Spurs make WSL strides as Man Utd seek forward power",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-        "publishedAt": "2026-12-19T20:17:15.000Z",
+        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+        "publishedAt": "2026-12-20T18:12:52.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-        "publishedAt": "2026-12-19T20:00:18.000Z",
+        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+        "publishedAt": "2026-12-20T18:28:51.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-        "publishedAt": "2026-12-19T20:00:34.000Z",
+        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
+        "publishedAt": "2026-12-20T19:13:16.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-        "publishedAt": "2026-12-19T20:00:31.000Z",
+        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
+        "publishedAt": "2026-12-20T18:43:07.000Z",
         "category": "sports",
         "zone": "in"
       }
@@ -2579,90 +2579,90 @@
   "sports_au": {
     "articles": [
       {
-        "title": "England begin Fleming era with statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T19:43:57.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Has Tribe created selection decision? SA-England player ratings",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+        "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
-        "publishedAt": "2026-12-20T15:04:09.000Z",
+        "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+        "publishedAt": "2026-12-20T18:53:52.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+        "title": "England still 'miles off' despite SA win - Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-        "publishedAt": "2026-12-20T06:37:35.000Z",
+        "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+        "publishedAt": "2026-12-20T17:47:56.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "New Zealand declare to set up thrilling finish v Australia",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+        "title": "Moyes questions desire as Everton's season continues to drift",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-        "publishedAt": "2026-12-20T09:05:24.000Z",
+        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+        "publishedAt": "2026-12-20T17:50:14.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+        "title": "Spurs make WSL strides as Man Utd seek forward power",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-        "publishedAt": "2026-12-19T20:17:15.000Z",
+        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+        "publishedAt": "2026-12-20T18:12:52.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-        "publishedAt": "2026-12-19T20:00:18.000Z",
+        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+        "publishedAt": "2026-12-20T18:28:51.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-        "publishedAt": "2026-12-19T20:00:34.000Z",
+        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
+        "publishedAt": "2026-12-20T19:13:16.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-        "publishedAt": "2026-12-19T20:00:31.000Z",
+        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
+        "publishedAt": "2026-12-20T18:43:07.000Z",
         "category": "sports",
         "zone": "au"
       }
@@ -2671,90 +2671,90 @@
   "sports_ca": {
     "articles": [
       {
-        "title": "England begin Fleming era with statement win in South Africa",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-        "publishedAt": "2026-12-20T14:42:37.000Z",
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T19:43:57.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Has Tribe created selection decision? SA-England player ratings",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+        "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
-        "publishedAt": "2026-12-20T15:04:09.000Z",
+        "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+        "publishedAt": "2026-12-20T18:53:52.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+        "title": "England still 'miles off' despite SA win - Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-        "publishedAt": "2026-12-20T06:37:35.000Z",
+        "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+        "publishedAt": "2026-12-20T17:47:56.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "New Zealand declare to set up thrilling finish v Australia",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+        "title": "Moyes questions desire as Everton's season continues to drift",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-        "publishedAt": "2026-12-20T09:05:24.000Z",
+        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+        "publishedAt": "2026-12-20T17:50:14.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+        "title": "Spurs make WSL strides as Man Utd seek forward power",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-        "publishedAt": "2026-12-19T20:17:15.000Z",
+        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+        "publishedAt": "2026-12-20T18:12:52.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-        "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-        "publishedAt": "2026-12-19T20:00:18.000Z",
+        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+        "publishedAt": "2026-12-20T18:28:51.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-        "publishedAt": "2026-12-19T20:00:34.000Z",
+        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
+        "publishedAt": "2026-12-20T19:13:16.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-        "publishedAt": "2026-12-19T20:00:31.000Z",
+        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
+        "publishedAt": "2026-12-20T18:43:07.000Z",
         "category": "sports",
         "zone": "ca"
       }
