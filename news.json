@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:55:10.756Z",
+  "generatedAt": "2026-12-20T23:09:50.490Z",
   "general_us": {
     "articles": [
       {
@@ -53,7 +53,7 @@
           "name": "RSS Feed"
         },
         "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "publishedAt": "2026-12-20T15:50:30.000Z",
+        "publishedAt": "2026-12-20T22:19:15.000Z",
         "category": "general",
         "zone": "us"
       },
@@ -69,6 +69,17 @@
         "zone": "us"
       },
       {
+        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+        "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+        "publishedAt": "2026-12-20T21:06:14.000Z",
+        "category": "general",
+        "zone": "us"
+      },
+      {
         "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
         "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -76,17 +87,6 @@
         },
         "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
         "publishedAt": "2026-12-20T15:29:13.000Z",
-        "category": "general",
-        "zone": "us"
-      },
-      {
-        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-        "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-        "publishedAt": "2026-12-20T13:11:23.000Z",
         "category": "general",
         "zone": "us"
       }
@@ -145,7 +145,7 @@
           "name": "RSS Feed"
         },
         "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "publishedAt": "2026-12-20T15:50:30.000Z",
+        "publishedAt": "2026-12-20T22:19:15.000Z",
         "category": "general",
         "zone": "gb"
       },
@@ -161,6 +161,17 @@
         "zone": "gb"
       },
       {
+        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+        "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+        "publishedAt": "2026-12-20T21:06:14.000Z",
+        "category": "general",
+        "zone": "gb"
+      },
+      {
         "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
         "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -168,17 +179,6 @@
         },
         "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
         "publishedAt": "2026-12-20T15:29:13.000Z",
-        "category": "general",
-        "zone": "gb"
-      },
-      {
-        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-        "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-        "publishedAt": "2026-12-20T13:11:23.000Z",
         "category": "general",
         "zone": "gb"
       }
@@ -237,7 +237,7 @@
           "name": "RSS Feed"
         },
         "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "publishedAt": "2026-12-20T15:50:30.000Z",
+        "publishedAt": "2026-12-20T22:19:15.000Z",
         "category": "general",
         "zone": "in"
       },
@@ -253,6 +253,17 @@
         "zone": "in"
       },
       {
+        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+        "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+        "publishedAt": "2026-12-20T21:06:14.000Z",
+        "category": "general",
+        "zone": "in"
+      },
+      {
         "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
         "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -260,17 +271,6 @@
         },
         "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
         "publishedAt": "2026-12-20T15:29:13.000Z",
-        "category": "general",
-        "zone": "in"
-      },
-      {
-        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-        "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-        "publishedAt": "2026-12-20T13:11:23.000Z",
         "category": "general",
         "zone": "in"
       }
@@ -329,7 +329,7 @@
           "name": "RSS Feed"
         },
         "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "publishedAt": "2026-12-20T15:50:30.000Z",
+        "publishedAt": "2026-12-20T22:19:15.000Z",
         "category": "general",
         "zone": "au"
       },
@@ -345,6 +345,17 @@
         "zone": "au"
       },
       {
+        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+        "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+        "publishedAt": "2026-12-20T21:06:14.000Z",
+        "category": "general",
+        "zone": "au"
+      },
+      {
         "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
         "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -352,17 +363,6 @@
         },
         "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
         "publishedAt": "2026-12-20T15:29:13.000Z",
-        "category": "general",
-        "zone": "au"
-      },
-      {
-        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-        "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-        "publishedAt": "2026-12-20T13:11:23.000Z",
         "category": "general",
         "zone": "au"
       }
@@ -421,7 +421,7 @@
           "name": "RSS Feed"
         },
         "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "publishedAt": "2026-12-20T15:50:30.000Z",
+        "publishedAt": "2026-12-20T22:19:15.000Z",
         "category": "general",
         "zone": "ca"
       },
@@ -437,6 +437,17 @@
         "zone": "ca"
       },
       {
+        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+        "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+        "publishedAt": "2026-12-20T21:06:14.000Z",
+        "category": "general",
+        "zone": "ca"
+      },
+      {
         "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
         "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -444,17 +455,6 @@
         },
         "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
         "publishedAt": "2026-12-20T15:29:13.000Z",
-        "category": "general",
-        "zone": "ca"
-      },
-      {
-        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-        "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-        "publishedAt": "2026-12-20T13:11:23.000Z",
         "category": "general",
         "zone": "ca"
       }
@@ -923,6 +923,17 @@
   "entertainment_us": {
     "articles": [
       {
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "publishedAt": "2026-12-20T20:05:13.000Z",
+        "category": "entertainment",
+        "zone": "us"
+      },
+      {
         "title": "Strictly Come Dancing crowns its latest winner",
         "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -930,6 +941,17 @@
         },
         "description": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
         "publishedAt": "2026-12-19T21:49:01.000Z",
+        "category": "entertainment",
+        "zone": "us"
+      },
+      {
+        "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
+        "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+        "publishedAt": "2026-12-20T22:03:12.000Z",
         "category": "entertainment",
         "zone": "us"
       },
@@ -956,17 +978,6 @@
         "zone": "us"
       },
       {
-        "title": "Chinese premiere of Dune: Part Three cancelled",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-        "publishedAt": "2026-12-20T03:56:01.000Z",
-        "category": "entertainment",
-        "zone": "us"
-      },
-      {
         "title": "Justin Timberlake tells documentary he was abused as a toddler",
         "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -978,6 +989,17 @@
         "zone": "us"
       },
       {
+        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "publishedAt": "2026-12-20T03:56:01.000Z",
+        "category": "entertainment",
+        "zone": "us"
+      },
+      {
         "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
         "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -985,28 +1007,6 @@
         },
         "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
         "publishedAt": "2026-12-18T00:42:47.000Z",
-        "category": "entertainment",
-        "zone": "us"
-      },
-      {
-        "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-        "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-        "publishedAt": "2026-12-18T14:21:37.000Z",
-        "category": "entertainment",
-        "zone": "us"
-      },
-      {
-        "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
-        "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
-        "publishedAt": "2026-12-20T08:52:15.000Z",
         "category": "entertainment",
         "zone": "us"
       }
@@ -1015,6 +1015,17 @@
   "entertainment_gb": {
     "articles": [
       {
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "publishedAt": "2026-12-20T20:05:13.000Z",
+        "category": "entertainment",
+        "zone": "gb"
+      },
+      {
         "title": "Strictly Come Dancing crowns its latest winner",
         "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1022,6 +1033,17 @@
         },
         "description": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
         "publishedAt": "2026-12-19T21:49:01.000Z",
+        "category": "entertainment",
+        "zone": "gb"
+      },
+      {
+        "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
+        "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+        "publishedAt": "2026-12-20T22:03:12.000Z",
         "category": "entertainment",
         "zone": "gb"
       },
@@ -1048,17 +1070,6 @@
         "zone": "gb"
       },
       {
-        "title": "Chinese premiere of Dune: Part Three cancelled",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-        "publishedAt": "2026-12-20T03:56:01.000Z",
-        "category": "entertainment",
-        "zone": "gb"
-      },
-      {
         "title": "Justin Timberlake tells documentary he was abused as a toddler",
         "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1070,6 +1081,17 @@
         "zone": "gb"
       },
       {
+        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "publishedAt": "2026-12-20T03:56:01.000Z",
+        "category": "entertainment",
+        "zone": "gb"
+      },
+      {
         "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
         "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1077,28 +1099,6 @@
         },
         "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
         "publishedAt": "2026-12-18T00:42:47.000Z",
-        "category": "entertainment",
-        "zone": "gb"
-      },
-      {
-        "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-        "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-        "publishedAt": "2026-12-18T14:21:37.000Z",
-        "category": "entertainment",
-        "zone": "gb"
-      },
-      {
-        "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
-        "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
-        "publishedAt": "2026-12-20T08:52:15.000Z",
         "category": "entertainment",
         "zone": "gb"
       }
@@ -1107,6 +1107,17 @@
   "entertainment_in": {
     "articles": [
       {
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "publishedAt": "2026-12-20T20:05:13.000Z",
+        "category": "entertainment",
+        "zone": "in"
+      },
+      {
         "title": "Strictly Come Dancing crowns its latest winner",
         "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1114,6 +1125,17 @@
         },
         "description": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
         "publishedAt": "2026-12-19T21:49:01.000Z",
+        "category": "entertainment",
+        "zone": "in"
+      },
+      {
+        "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
+        "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+        "publishedAt": "2026-12-20T22:03:12.000Z",
         "category": "entertainment",
         "zone": "in"
       },
@@ -1140,17 +1162,6 @@
         "zone": "in"
       },
       {
-        "title": "Chinese premiere of Dune: Part Three cancelled",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-        "publishedAt": "2026-12-20T03:56:01.000Z",
-        "category": "entertainment",
-        "zone": "in"
-      },
-      {
         "title": "Justin Timberlake tells documentary he was abused as a toddler",
         "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1162,6 +1173,17 @@
         "zone": "in"
       },
       {
+        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "publishedAt": "2026-12-20T03:56:01.000Z",
+        "category": "entertainment",
+        "zone": "in"
+      },
+      {
         "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
         "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1169,28 +1191,6 @@
         },
         "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
         "publishedAt": "2026-12-18T00:42:47.000Z",
-        "category": "entertainment",
-        "zone": "in"
-      },
-      {
-        "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-        "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-        "publishedAt": "2026-12-18T14:21:37.000Z",
-        "category": "entertainment",
-        "zone": "in"
-      },
-      {
-        "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
-        "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
-        "publishedAt": "2026-12-20T08:52:15.000Z",
         "category": "entertainment",
         "zone": "in"
       }
@@ -1199,6 +1199,17 @@
   "entertainment_au": {
     "articles": [
       {
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "publishedAt": "2026-12-20T20:05:13.000Z",
+        "category": "entertainment",
+        "zone": "au"
+      },
+      {
         "title": "Strictly Come Dancing crowns its latest winner",
         "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1206,6 +1217,17 @@
         },
         "description": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
         "publishedAt": "2026-12-19T21:49:01.000Z",
+        "category": "entertainment",
+        "zone": "au"
+      },
+      {
+        "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
+        "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+        "publishedAt": "2026-12-20T22:03:12.000Z",
         "category": "entertainment",
         "zone": "au"
       },
@@ -1232,17 +1254,6 @@
         "zone": "au"
       },
       {
-        "title": "Chinese premiere of Dune: Part Three cancelled",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-        "publishedAt": "2026-12-20T03:56:01.000Z",
-        "category": "entertainment",
-        "zone": "au"
-      },
-      {
         "title": "Justin Timberlake tells documentary he was abused as a toddler",
         "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1254,6 +1265,17 @@
         "zone": "au"
       },
       {
+        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "publishedAt": "2026-12-20T03:56:01.000Z",
+        "category": "entertainment",
+        "zone": "au"
+      },
+      {
         "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
         "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1261,28 +1283,6 @@
         },
         "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
         "publishedAt": "2026-12-18T00:42:47.000Z",
-        "category": "entertainment",
-        "zone": "au"
-      },
-      {
-        "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-        "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-        "publishedAt": "2026-12-18T14:21:37.000Z",
-        "category": "entertainment",
-        "zone": "au"
-      },
-      {
-        "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
-        "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
-        "publishedAt": "2026-12-20T08:52:15.000Z",
         "category": "entertainment",
         "zone": "au"
       }
@@ -1291,6 +1291,17 @@
   "entertainment_ca": {
     "articles": [
       {
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "publishedAt": "2026-12-20T20:05:13.000Z",
+        "category": "entertainment",
+        "zone": "ca"
+      },
+      {
         "title": "Strictly Come Dancing crowns its latest winner",
         "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1298,6 +1309,17 @@
         },
         "description": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
         "publishedAt": "2026-12-19T21:49:01.000Z",
+        "category": "entertainment",
+        "zone": "ca"
+      },
+      {
+        "title": "Sir Jonathan Pryce says dementia diagnosis needs more than a leaflet",
+        "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
+        "publishedAt": "2026-12-20T22:03:12.000Z",
         "category": "entertainment",
         "zone": "ca"
       },
@@ -1324,17 +1346,6 @@
         "zone": "ca"
       },
       {
-        "title": "Chinese premiere of Dune: Part Three cancelled",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
-        "publishedAt": "2026-12-20T03:56:01.000Z",
-        "category": "entertainment",
-        "zone": "ca"
-      },
-      {
         "title": "Justin Timberlake tells documentary he was abused as a toddler",
         "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1346,6 +1357,17 @@
         "zone": "ca"
       },
       {
+        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "publishedAt": "2026-12-20T03:56:01.000Z",
+        "category": "entertainment",
+        "zone": "ca"
+      },
+      {
         "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
         "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -1353,28 +1375,6 @@
         },
         "description": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
         "publishedAt": "2026-12-18T00:42:47.000Z",
-        "category": "entertainment",
-        "zone": "ca"
-      },
-      {
-        "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-        "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-        "publishedAt": "2026-12-18T14:21:37.000Z",
-        "category": "entertainment",
-        "zone": "ca"
-      },
-      {
-        "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
-        "url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
-        "publishedAt": "2026-12-20T08:52:15.000Z",
         "category": "entertainment",
         "zone": "ca"
       }
@@ -2303,17 +2303,6 @@
   "sports_us": {
     "articles": [
       {
-        "title": "Ipswich sack manager O'Neil after just six months",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-        "publishedAt": "2026-12-20T19:43:57.000Z",
-        "category": "sports",
-        "zone": "us"
-      },
-      {
         "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
         "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2321,6 +2310,39 @@
         },
         "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
         "publishedAt": "2026-12-20T18:53:52.000Z",
+        "category": "sports",
+        "zone": "us"
+      },
+      {
+        "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "publishedAt": "2026-12-20T20:03:21.000Z",
+        "category": "sports",
+        "zone": "us"
+      },
+      {
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T22:54:58.000Z",
+        "category": "sports",
+        "zone": "us"
+      },
+      {
+        "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+        "publishedAt": "2026-12-20T21:04:39.000Z",
         "category": "sports",
         "zone": "us"
       },
@@ -2336,57 +2358,35 @@
         "zone": "us"
       },
       {
-        "title": "Moyes questions desire as Everton's season continues to drift",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+        "title": "Greaves makes history with comeback & Littler wins",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
-        "publishedAt": "2026-12-20T17:50:14.000Z",
+        "description": "Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.",
+        "publishedAt": "2026-12-20T21:33:46.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Spurs make WSL strides as Man Utd seek forward power",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+        "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
-        "publishedAt": "2026-12-20T18:12:52.000Z",
+        "description": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+        "publishedAt": "2026-12-20T21:30:14.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+        "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-        "publishedAt": "2026-12-20T18:28:51.000Z",
-        "category": "sports",
-        "zone": "us"
-      },
-      {
-        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
-        "publishedAt": "2026-12-20T19:13:16.000Z",
-        "category": "sports",
-        "zone": "us"
-      },
-      {
-        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
-        "publishedAt": "2026-12-20T18:43:07.000Z",
+        "description": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
+        "publishedAt": "2026-12-20T20:03:18.000Z",
         "category": "sports",
         "zone": "us"
       }
@@ -2395,17 +2395,6 @@
   "sports_gb": {
     "articles": [
       {
-        "title": "Ipswich sack manager O'Neil after just six months",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-        "publishedAt": "2026-12-20T19:43:57.000Z",
-        "category": "sports",
-        "zone": "gb"
-      },
-      {
         "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
         "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2413,6 +2402,39 @@
         },
         "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
         "publishedAt": "2026-12-20T18:53:52.000Z",
+        "category": "sports",
+        "zone": "gb"
+      },
+      {
+        "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "publishedAt": "2026-12-20T20:03:21.000Z",
+        "category": "sports",
+        "zone": "gb"
+      },
+      {
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T22:54:58.000Z",
+        "category": "sports",
+        "zone": "gb"
+      },
+      {
+        "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+        "publishedAt": "2026-12-20T21:04:39.000Z",
         "category": "sports",
         "zone": "gb"
       },
@@ -2428,57 +2450,35 @@
         "zone": "gb"
       },
       {
-        "title": "Moyes questions desire as Everton's season continues to drift",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+        "title": "Greaves makes history with comeback & Littler wins",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
-        "publishedAt": "2026-12-20T17:50:14.000Z",
+        "description": "Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.",
+        "publishedAt": "2026-12-20T21:33:46.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Spurs make WSL strides as Man Utd seek forward power",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+        "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
-        "publishedAt": "2026-12-20T18:12:52.000Z",
+        "description": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+        "publishedAt": "2026-12-20T21:30:14.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+        "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-        "publishedAt": "2026-12-20T18:28:51.000Z",
-        "category": "sports",
-        "zone": "gb"
-      },
-      {
-        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
-        "publishedAt": "2026-12-20T19:13:16.000Z",
-        "category": "sports",
-        "zone": "gb"
-      },
-      {
-        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
-        "publishedAt": "2026-12-20T18:43:07.000Z",
+        "description": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
+        "publishedAt": "2026-12-20T20:03:18.000Z",
         "category": "sports",
         "zone": "gb"
       }
@@ -2487,17 +2487,6 @@
   "sports_in": {
     "articles": [
       {
-        "title": "Ipswich sack manager O'Neil after just six months",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-        "publishedAt": "2026-12-20T19:43:57.000Z",
-        "category": "sports",
-        "zone": "in"
-      },
-      {
         "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
         "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2505,6 +2494,39 @@
         },
         "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
         "publishedAt": "2026-12-20T18:53:52.000Z",
+        "category": "sports",
+        "zone": "in"
+      },
+      {
+        "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "publishedAt": "2026-12-20T20:03:21.000Z",
+        "category": "sports",
+        "zone": "in"
+      },
+      {
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T22:54:58.000Z",
+        "category": "sports",
+        "zone": "in"
+      },
+      {
+        "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+        "publishedAt": "2026-12-20T21:04:39.000Z",
         "category": "sports",
         "zone": "in"
       },
@@ -2520,57 +2542,35 @@
         "zone": "in"
       },
       {
-        "title": "Moyes questions desire as Everton's season continues to drift",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+        "title": "Greaves makes history with comeback & Littler wins",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
-        "publishedAt": "2026-12-20T17:50:14.000Z",
+        "description": "Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.",
+        "publishedAt": "2026-12-20T21:33:46.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Spurs make WSL strides as Man Utd seek forward power",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+        "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
-        "publishedAt": "2026-12-20T18:12:52.000Z",
+        "description": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+        "publishedAt": "2026-12-20T21:30:14.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+        "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-        "publishedAt": "2026-12-20T18:28:51.000Z",
-        "category": "sports",
-        "zone": "in"
-      },
-      {
-        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
-        "publishedAt": "2026-12-20T19:13:16.000Z",
-        "category": "sports",
-        "zone": "in"
-      },
-      {
-        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
-        "publishedAt": "2026-12-20T18:43:07.000Z",
+        "description": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
+        "publishedAt": "2026-12-20T20:03:18.000Z",
         "category": "sports",
         "zone": "in"
       }
@@ -2579,17 +2579,6 @@
   "sports_au": {
     "articles": [
       {
-        "title": "Ipswich sack manager O'Neil after just six months",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-        "publishedAt": "2026-12-20T19:43:57.000Z",
-        "category": "sports",
-        "zone": "au"
-      },
-      {
         "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
         "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2597,6 +2586,39 @@
         },
         "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
         "publishedAt": "2026-12-20T18:53:52.000Z",
+        "category": "sports",
+        "zone": "au"
+      },
+      {
+        "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "publishedAt": "2026-12-20T20:03:21.000Z",
+        "category": "sports",
+        "zone": "au"
+      },
+      {
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T22:54:58.000Z",
+        "category": "sports",
+        "zone": "au"
+      },
+      {
+        "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+        "publishedAt": "2026-12-20T21:04:39.000Z",
         "category": "sports",
         "zone": "au"
       },
@@ -2612,57 +2634,35 @@
         "zone": "au"
       },
       {
-        "title": "Moyes questions desire as Everton's season continues to drift",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+        "title": "Greaves makes history with comeback & Littler wins",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
-        "publishedAt": "2026-12-20T17:50:14.000Z",
+        "description": "Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.",
+        "publishedAt": "2026-12-20T21:33:46.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Spurs make WSL strides as Man Utd seek forward power",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+        "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
-        "publishedAt": "2026-12-20T18:12:52.000Z",
+        "description": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+        "publishedAt": "2026-12-20T21:30:14.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+        "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-        "publishedAt": "2026-12-20T18:28:51.000Z",
-        "category": "sports",
-        "zone": "au"
-      },
-      {
-        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
-        "publishedAt": "2026-12-20T19:13:16.000Z",
-        "category": "sports",
-        "zone": "au"
-      },
-      {
-        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
-        "publishedAt": "2026-12-20T18:43:07.000Z",
+        "description": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
+        "publishedAt": "2026-12-20T20:03:18.000Z",
         "category": "sports",
         "zone": "au"
       }
@@ -2671,17 +2671,6 @@
   "sports_ca": {
     "articles": [
       {
-        "title": "Ipswich sack manager O'Neil after just six months",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-        "publishedAt": "2026-12-20T19:43:57.000Z",
-        "category": "sports",
-        "zone": "ca"
-      },
-      {
         "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
         "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -2689,6 +2678,39 @@
         },
         "description": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
         "publishedAt": "2026-12-20T18:53:52.000Z",
+        "category": "sports",
+        "zone": "ca"
+      },
+      {
+        "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "publishedAt": "2026-12-20T20:03:21.000Z",
+        "category": "sports",
+        "zone": "ca"
+      },
+      {
+        "title": "Ipswich sack manager O'Neil after just six months",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+        "publishedAt": "2026-12-20T22:54:58.000Z",
+        "category": "sports",
+        "zone": "ca"
+      },
+      {
+        "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+        "publishedAt": "2026-12-20T21:04:39.000Z",
         "category": "sports",
         "zone": "ca"
       },
@@ -2704,57 +2726,35 @@
         "zone": "ca"
       },
       {
-        "title": "Moyes questions desire as Everton's season continues to drift",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+        "title": "Greaves makes history with comeback & Littler wins",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
-        "publishedAt": "2026-12-20T17:50:14.000Z",
+        "description": "Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.",
+        "publishedAt": "2026-12-20T21:33:46.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Spurs make WSL strides as Man Utd seek forward power",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+        "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
-        "publishedAt": "2026-12-20T18:12:52.000Z",
+        "description": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+        "publishedAt": "2026-12-20T21:30:14.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+        "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-        "publishedAt": "2026-12-20T18:28:51.000Z",
-        "category": "sports",
-        "zone": "ca"
-      },
-      {
-        "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
-        "publishedAt": "2026-12-20T19:13:16.000Z",
-        "category": "sports",
-        "zone": "ca"
-      },
-      {
-        "title": "Top at Christmas - are McInnes' Rangers finally the real deal?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
-        "publishedAt": "2026-12-20T18:43:07.000Z",
+        "description": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
+        "publishedAt": "2026-12-20T20:03:18.000Z",
         "category": "sports",
         "zone": "ca"
       }
