@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:29:45.235Z",
+  "generatedAt": "2026-12-27T01:15:20.782Z",
   "general_us": {
     "articles": [
       {
@@ -21,6 +21,17 @@
         },
         "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
         "publishedAt": "2026-12-26T16:48:08.000Z",
+        "category": "general",
+        "zone": "us"
+      },
+      {
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "publishedAt": "2026-12-27T00:38:41.000Z",
         "category": "general",
         "zone": "us"
       },
@@ -58,35 +69,24 @@
         "zone": "us"
       },
       {
-        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "publishedAt": "2026-12-26T19:03:59.000Z",
+        "description": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
+        "publishedAt": "2026-12-26T13:18:48.000Z",
         "category": "general",
         "zone": "us"
       },
       {
-        "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-        "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+        "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+        "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-        "publishedAt": "2026-12-26T16:45:35.000Z",
-        "category": "general",
-        "zone": "us"
-      },
-      {
-        "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-        "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-        "publishedAt": "2026-12-26T00:00:29.000Z",
+        "description": "How much attention did you pay to what happened in the world over the past seven days?",
+        "publishedAt": "2026-12-26T23:51:05.000Z",
         "category": "general",
         "zone": "us"
       }
@@ -117,6 +117,17 @@
         "zone": "gb"
       },
       {
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "publishedAt": "2026-12-27T00:38:41.000Z",
+        "category": "general",
+        "zone": "gb"
+      },
+      {
         "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
         "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -150,35 +161,24 @@
         "zone": "gb"
       },
       {
-        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "publishedAt": "2026-12-26T19:03:59.000Z",
+        "description": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
+        "publishedAt": "2026-12-26T13:18:48.000Z",
         "category": "general",
         "zone": "gb"
       },
       {
-        "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-        "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+        "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+        "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-        "publishedAt": "2026-12-26T16:45:35.000Z",
-        "category": "general",
-        "zone": "gb"
-      },
-      {
-        "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-        "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-        "publishedAt": "2026-12-26T00:00:29.000Z",
+        "description": "How much attention did you pay to what happened in the world over the past seven days?",
+        "publishedAt": "2026-12-26T23:51:05.000Z",
         "category": "general",
         "zone": "gb"
       }
@@ -209,6 +209,17 @@
         "zone": "in"
       },
       {
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "publishedAt": "2026-12-27T00:38:41.000Z",
+        "category": "general",
+        "zone": "in"
+      },
+      {
         "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
         "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -242,35 +253,24 @@
         "zone": "in"
       },
       {
-        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "publishedAt": "2026-12-26T19:03:59.000Z",
+        "description": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
+        "publishedAt": "2026-12-26T13:18:48.000Z",
         "category": "general",
         "zone": "in"
       },
       {
-        "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-        "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+        "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+        "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-        "publishedAt": "2026-12-26T16:45:35.000Z",
-        "category": "general",
-        "zone": "in"
-      },
-      {
-        "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-        "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-        "publishedAt": "2026-12-26T00:00:29.000Z",
+        "description": "How much attention did you pay to what happened in the world over the past seven days?",
+        "publishedAt": "2026-12-26T23:51:05.000Z",
         "category": "general",
         "zone": "in"
       }
@@ -301,6 +301,17 @@
         "zone": "au"
       },
       {
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "publishedAt": "2026-12-27T00:38:41.000Z",
+        "category": "general",
+        "zone": "au"
+      },
+      {
         "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
         "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -334,35 +345,24 @@
         "zone": "au"
       },
       {
-        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "publishedAt": "2026-12-26T19:03:59.000Z",
+        "description": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
+        "publishedAt": "2026-12-26T13:18:48.000Z",
         "category": "general",
         "zone": "au"
       },
       {
-        "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-        "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+        "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+        "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-        "publishedAt": "2026-12-26T16:45:35.000Z",
-        "category": "general",
-        "zone": "au"
-      },
-      {
-        "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-        "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-        "publishedAt": "2026-12-26T00:00:29.000Z",
+        "description": "How much attention did you pay to what happened in the world over the past seven days?",
+        "publishedAt": "2026-12-26T23:51:05.000Z",
         "category": "general",
         "zone": "au"
       }
@@ -393,6 +393,17 @@
         "zone": "ca"
       },
       {
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "publishedAt": "2026-12-27T00:38:41.000Z",
+        "category": "general",
+        "zone": "ca"
+      },
+      {
         "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
         "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -426,35 +437,24 @@
         "zone": "ca"
       },
       {
-        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-        "publishedAt": "2026-12-26T19:03:59.000Z",
+        "description": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
+        "publishedAt": "2026-12-26T13:18:48.000Z",
         "category": "general",
         "zone": "ca"
       },
       {
-        "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-        "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+        "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+        "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-        "publishedAt": "2026-12-26T16:45:35.000Z",
-        "category": "general",
-        "zone": "ca"
-      },
-      {
-        "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-        "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-        "publishedAt": "2026-12-26T00:00:29.000Z",
+        "description": "How much attention did you pay to what happened in the world over the past seven days?",
+        "publishedAt": "2026-12-26T23:51:05.000Z",
         "category": "general",
         "zone": "ca"
       }
@@ -2303,90 +2303,90 @@
   "sports_us": {
     "articles": [
       {
-        "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+        "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-        "publishedAt": "2026-12-26T21:16:32.000Z",
+        "description": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "publishedAt": "2026-12-26T22:37:47.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+        "title": "Contentious Hull equaliser earns draw with Liverpool",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-        "publishedAt": "2026-12-26T19:34:43.000Z",
+        "description": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "publishedAt": "2026-12-26T22:37:30.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Bavuma battles before England dismiss South Africa for 247",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+        "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-        "publishedAt": "2026-12-26T16:04:16.000Z",
+        "description": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:14.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+        "title": "Gruev howler condemns Leeds to defeat at Villa",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-        "publishedAt": "2026-12-26T19:22:15.000Z",
+        "description": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+        "publishedAt": "2026-12-26T22:37:06.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+        "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-        "publishedAt": "2026-12-26T20:21:21.000Z",
+        "description": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+        "publishedAt": "2026-12-26T22:37:25.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Six-try Bristol beat Newcastle to go top of Prem",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+        "title": "Sunderland win at Everton as pressure mounts on Moyes",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
-        "publishedAt": "2026-12-26T17:20:21.000Z",
+        "description": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:09.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Lulamba becomes joint-youngest King George winner",
-        "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-        "publishedAt": "2026-12-26T15:59:30.000Z",
+        "description": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+        "publishedAt": "2026-12-26T22:37:20.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Rotherham apologise after music played as fan treated",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+        "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+        "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-        "publishedAt": "2026-12-26T19:27:08.000Z",
+        "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "publishedAt": "2026-12-26T23:41:23.000Z",
         "category": "sports",
         "zone": "us"
       }
@@ -2395,90 +2395,90 @@
   "sports_gb": {
     "articles": [
       {
-        "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+        "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-        "publishedAt": "2026-12-26T21:16:32.000Z",
+        "description": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "publishedAt": "2026-12-26T22:37:47.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+        "title": "Contentious Hull equaliser earns draw with Liverpool",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-        "publishedAt": "2026-12-26T19:34:43.000Z",
+        "description": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "publishedAt": "2026-12-26T22:37:30.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Bavuma battles before England dismiss South Africa for 247",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+        "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-        "publishedAt": "2026-12-26T16:04:16.000Z",
+        "description": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:14.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+        "title": "Gruev howler condemns Leeds to defeat at Villa",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-        "publishedAt": "2026-12-26T19:22:15.000Z",
+        "description": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+        "publishedAt": "2026-12-26T22:37:06.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+        "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-        "publishedAt": "2026-12-26T20:21:21.000Z",
+        "description": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+        "publishedAt": "2026-12-26T22:37:25.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Six-try Bristol beat Newcastle to go top of Prem",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+        "title": "Sunderland win at Everton as pressure mounts on Moyes",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
-        "publishedAt": "2026-12-26T17:20:21.000Z",
+        "description": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:09.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Lulamba becomes joint-youngest King George winner",
-        "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-        "publishedAt": "2026-12-26T15:59:30.000Z",
+        "description": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+        "publishedAt": "2026-12-26T22:37:20.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Rotherham apologise after music played as fan treated",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+        "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+        "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-        "publishedAt": "2026-12-26T19:27:08.000Z",
+        "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "publishedAt": "2026-12-26T23:41:23.000Z",
         "category": "sports",
         "zone": "gb"
       }
@@ -2487,90 +2487,90 @@
   "sports_in": {
     "articles": [
       {
-        "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+        "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-        "publishedAt": "2026-12-26T21:16:32.000Z",
+        "description": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "publishedAt": "2026-12-26T22:37:47.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+        "title": "Contentious Hull equaliser earns draw with Liverpool",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-        "publishedAt": "2026-12-26T19:34:43.000Z",
+        "description": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "publishedAt": "2026-12-26T22:37:30.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Bavuma battles before England dismiss South Africa for 247",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+        "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-        "publishedAt": "2026-12-26T16:04:16.000Z",
+        "description": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:14.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+        "title": "Gruev howler condemns Leeds to defeat at Villa",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-        "publishedAt": "2026-12-26T19:22:15.000Z",
+        "description": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+        "publishedAt": "2026-12-26T22:37:06.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+        "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-        "publishedAt": "2026-12-26T20:21:21.000Z",
+        "description": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+        "publishedAt": "2026-12-26T22:37:25.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Six-try Bristol beat Newcastle to go top of Prem",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+        "title": "Sunderland win at Everton as pressure mounts on Moyes",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
-        "publishedAt": "2026-12-26T17:20:21.000Z",
+        "description": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:09.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Lulamba becomes joint-youngest King George winner",
-        "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-        "publishedAt": "2026-12-26T15:59:30.000Z",
+        "description": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+        "publishedAt": "2026-12-26T22:37:20.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Rotherham apologise after music played as fan treated",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+        "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+        "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-        "publishedAt": "2026-12-26T19:27:08.000Z",
+        "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "publishedAt": "2026-12-26T23:41:23.000Z",
         "category": "sports",
         "zone": "in"
       }
@@ -2579,90 +2579,90 @@
   "sports_au": {
     "articles": [
       {
-        "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+        "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-        "publishedAt": "2026-12-26T21:16:32.000Z",
+        "description": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "publishedAt": "2026-12-26T22:37:47.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+        "title": "Contentious Hull equaliser earns draw with Liverpool",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-        "publishedAt": "2026-12-26T19:34:43.000Z",
+        "description": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "publishedAt": "2026-12-26T22:37:30.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Bavuma battles before England dismiss South Africa for 247",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+        "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-        "publishedAt": "2026-12-26T16:04:16.000Z",
+        "description": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:14.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+        "title": "Gruev howler condemns Leeds to defeat at Villa",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-        "publishedAt": "2026-12-26T19:22:15.000Z",
+        "description": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+        "publishedAt": "2026-12-26T22:37:06.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+        "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-        "publishedAt": "2026-12-26T20:21:21.000Z",
+        "description": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+        "publishedAt": "2026-12-26T22:37:25.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Six-try Bristol beat Newcastle to go top of Prem",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+        "title": "Sunderland win at Everton as pressure mounts on Moyes",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
-        "publishedAt": "2026-12-26T17:20:21.000Z",
+        "description": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:09.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Lulamba becomes joint-youngest King George winner",
-        "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-        "publishedAt": "2026-12-26T15:59:30.000Z",
+        "description": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+        "publishedAt": "2026-12-26T22:37:20.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Rotherham apologise after music played as fan treated",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+        "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+        "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-        "publishedAt": "2026-12-26T19:27:08.000Z",
+        "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "publishedAt": "2026-12-26T23:41:23.000Z",
         "category": "sports",
         "zone": "au"
       }
@@ -2671,90 +2671,90 @@
   "sports_ca": {
     "articles": [
       {
-        "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+        "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-        "publishedAt": "2026-12-26T21:16:32.000Z",
+        "description": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+        "publishedAt": "2026-12-26T22:37:47.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+        "title": "Contentious Hull equaliser earns draw with Liverpool",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-        "publishedAt": "2026-12-26T19:34:43.000Z",
+        "description": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+        "publishedAt": "2026-12-26T22:37:30.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Bavuma battles before England dismiss South Africa for 247",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+        "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-        "publishedAt": "2026-12-26T16:04:16.000Z",
+        "description": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:14.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+        "title": "Gruev howler condemns Leeds to defeat at Villa",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-        "publishedAt": "2026-12-26T19:22:15.000Z",
+        "description": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+        "publishedAt": "2026-12-26T22:37:06.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+        "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-        "publishedAt": "2026-12-26T20:21:21.000Z",
+        "description": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+        "publishedAt": "2026-12-26T22:37:25.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Six-try Bristol beat Newcastle to go top of Prem",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+        "title": "Sunderland win at Everton as pressure mounts on Moyes",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
-        "publishedAt": "2026-12-26T17:20:21.000Z",
+        "description": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+        "publishedAt": "2026-12-26T22:37:09.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Lulamba becomes joint-youngest King George winner",
-        "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+        "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-        "publishedAt": "2026-12-26T15:59:30.000Z",
+        "description": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+        "publishedAt": "2026-12-26T22:37:20.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Rotherham apologise after music played as fan treated",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+        "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+        "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-        "publishedAt": "2026-12-26T19:27:08.000Z",
+        "description": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+        "publishedAt": "2026-12-26T23:41:23.000Z",
         "category": "sports",
         "zone": "ca"
       }
