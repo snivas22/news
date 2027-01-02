@@ -1,15 +1,26 @@
 {
-  "generatedAt": "2027-01-02T11:09:45.071Z",
+  "generatedAt": "2027-01-02T17:58:23.786Z",
   "general_us": {
     "articles": [
       {
-        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-        "publishedAt": "2027-01-02T03:28:53.000Z",
+        "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+        "publishedAt": "2027-01-02T17:56:26.000Z",
+        "category": "general",
+        "zone": "us"
+      },
+      {
+        "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
+        "publishedAt": "2027-01-02T17:50:28.000Z",
         "category": "general",
         "zone": "us"
       },
@@ -19,41 +30,30 @@
         "source": {
           "name": "RSS Feed"
         },
-        "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-        "publishedAt": "2027-01-02T10:58:36.000Z",
+        "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
+        "publishedAt": "2027-01-02T17:48:09.000Z",
         "category": "general",
         "zone": "us"
       },
       {
-        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "title": "Hundreds of Middle East flights cancelled as Foreign Office advises against travel",
+        "url": "https://www.bbc.co.uk/news/articles/cw77715y23r2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-        "publishedAt": "2027-01-02T09:57:02.000Z",
+        "description": "British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.",
+        "publishedAt": "2027-01-02T14:40:58.000Z",
         "category": "general",
         "zone": "us"
       },
       {
-        "title": "Middle East conflict could tip world closer to recession, economist warns",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+        "url": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
-        "publishedAt": "2027-01-02T10:51:56.000Z",
-        "category": "general",
-        "zone": "us"
-      },
-      {
-        "title": "Storm Eric brings snow and ice for parts of the UK",
-        "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "description": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+        "publishedAt": "2027-01-02T12:55:59.000Z",
         "category": "general",
         "zone": "us"
       },
@@ -95,13 +95,24 @@
   "general_gb": {
     "articles": [
       {
-        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-        "publishedAt": "2027-01-02T03:28:53.000Z",
+        "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+        "publishedAt": "2027-01-02T17:56:26.000Z",
+        "category": "general",
+        "zone": "gb"
+      },
+      {
+        "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
+        "publishedAt": "2027-01-02T17:50:28.000Z",
         "category": "general",
         "zone": "gb"
       },
@@ -111,41 +122,30 @@
         "source": {
           "name": "RSS Feed"
         },
-        "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-        "publishedAt": "2027-01-02T10:58:36.000Z",
+        "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
+        "publishedAt": "2027-01-02T17:48:09.000Z",
         "category": "general",
         "zone": "gb"
       },
       {
-        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "title": "Hundreds of Middle East flights cancelled as Foreign Office advises against travel",
+        "url": "https://www.bbc.co.uk/news/articles/cw77715y23r2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-        "publishedAt": "2027-01-02T09:57:02.000Z",
+        "description": "British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.",
+        "publishedAt": "2027-01-02T14:40:58.000Z",
         "category": "general",
         "zone": "gb"
       },
       {
-        "title": "Middle East conflict could tip world closer to recession, economist warns",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+        "url": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
-        "publishedAt": "2027-01-02T10:51:56.000Z",
-        "category": "general",
-        "zone": "gb"
-      },
-      {
-        "title": "Storm Eric brings snow and ice for parts of the UK",
-        "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "description": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+        "publishedAt": "2027-01-02T12:55:59.000Z",
         "category": "general",
         "zone": "gb"
       },
@@ -187,13 +187,24 @@
   "general_in": {
     "articles": [
       {
-        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-        "publishedAt": "2027-01-02T03:28:53.000Z",
+        "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+        "publishedAt": "2027-01-02T17:56:26.000Z",
+        "category": "general",
+        "zone": "in"
+      },
+      {
+        "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
+        "publishedAt": "2027-01-02T17:50:28.000Z",
         "category": "general",
         "zone": "in"
       },
@@ -203,41 +214,30 @@
         "source": {
           "name": "RSS Feed"
         },
-        "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-        "publishedAt": "2027-01-02T10:58:36.000Z",
+        "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
+        "publishedAt": "2027-01-02T17:48:09.000Z",
         "category": "general",
         "zone": "in"
       },
       {
-        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "title": "Hundreds of Middle East flights cancelled as Foreign Office advises against travel",
+        "url": "https://www.bbc.co.uk/news/articles/cw77715y23r2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-        "publishedAt": "2027-01-02T09:57:02.000Z",
+        "description": "British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.",
+        "publishedAt": "2027-01-02T14:40:58.000Z",
         "category": "general",
         "zone": "in"
       },
       {
-        "title": "Middle East conflict could tip world closer to recession, economist warns",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+        "url": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
-        "publishedAt": "2027-01-02T10:51:56.000Z",
-        "category": "general",
-        "zone": "in"
-      },
-      {
-        "title": "Storm Eric brings snow and ice for parts of the UK",
-        "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "description": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+        "publishedAt": "2027-01-02T12:55:59.000Z",
         "category": "general",
         "zone": "in"
       },
@@ -279,13 +279,24 @@
   "general_au": {
     "articles": [
       {
-        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-        "publishedAt": "2027-01-02T03:28:53.000Z",
+        "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+        "publishedAt": "2027-01-02T17:56:26.000Z",
+        "category": "general",
+        "zone": "au"
+      },
+      {
+        "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
+        "publishedAt": "2027-01-02T17:50:28.000Z",
         "category": "general",
         "zone": "au"
       },
@@ -295,41 +306,30 @@
         "source": {
           "name": "RSS Feed"
         },
-        "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-        "publishedAt": "2027-01-02T10:58:36.000Z",
+        "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
+        "publishedAt": "2027-01-02T17:48:09.000Z",
         "category": "general",
         "zone": "au"
       },
       {
-        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "title": "Hundreds of Middle East flights cancelled as Foreign Office advises against travel",
+        "url": "https://www.bbc.co.uk/news/articles/cw77715y23r2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-        "publishedAt": "2027-01-02T09:57:02.000Z",
+        "description": "British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.",
+        "publishedAt": "2027-01-02T14:40:58.000Z",
         "category": "general",
         "zone": "au"
       },
       {
-        "title": "Middle East conflict could tip world closer to recession, economist warns",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+        "url": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
-        "publishedAt": "2027-01-02T10:51:56.000Z",
-        "category": "general",
-        "zone": "au"
-      },
-      {
-        "title": "Storm Eric brings snow and ice for parts of the UK",
-        "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "description": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+        "publishedAt": "2027-01-02T12:55:59.000Z",
         "category": "general",
         "zone": "au"
       },
@@ -371,13 +371,24 @@
   "general_ca": {
     "articles": [
       {
-        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-        "publishedAt": "2027-01-02T03:28:53.000Z",
+        "description": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+        "publishedAt": "2027-01-02T17:56:26.000Z",
+        "category": "general",
+        "zone": "ca"
+      },
+      {
+        "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
+        "publishedAt": "2027-01-02T17:50:28.000Z",
         "category": "general",
         "zone": "ca"
       },
@@ -387,41 +398,30 @@
         "source": {
           "name": "RSS Feed"
         },
-        "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-        "publishedAt": "2027-01-02T10:58:36.000Z",
+        "description": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
+        "publishedAt": "2027-01-02T17:48:09.000Z",
         "category": "general",
         "zone": "ca"
       },
       {
-        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "title": "Hundreds of Middle East flights cancelled as Foreign Office advises against travel",
+        "url": "https://www.bbc.co.uk/news/articles/cw77715y23r2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-        "publishedAt": "2027-01-02T09:57:02.000Z",
+        "description": "British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel.",
+        "publishedAt": "2027-01-02T14:40:58.000Z",
         "category": "general",
         "zone": "ca"
       },
       {
-        "title": "Middle East conflict could tip world closer to recession, economist warns",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+        "url": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
-        "publishedAt": "2027-01-02T10:51:56.000Z",
-        "category": "general",
-        "zone": "ca"
-      },
-      {
-        "title": "Storm Eric brings snow and ice for parts of the UK",
-        "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "description": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+        "publishedAt": "2027-01-02T12:55:59.000Z",
         "category": "general",
         "zone": "ca"
       },
@@ -463,6 +463,28 @@
   "business_us": {
     "articles": [
       {
+        "title": "Middle East conflict likely to renew pressure on energy prices",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+        "publishedAt": "2027-01-02T17:40:10.000Z",
+        "category": "business",
+        "zone": "us"
+      },
+      {
+        "title": "How Pepsi lost its fizz in the soda wars",
+        "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+        "publishedAt": "2027-01-02T01:07:52.000Z",
+        "category": "business",
+        "zone": "us"
+      },
+      {
         "title": "Energy bills rise for millions as price cap jumps by 26%",
         "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -518,17 +540,6 @@
         "zone": "us"
       },
       {
-        "title": "Bet365 boss gets £276m payout but profits fall",
-        "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-        "publishedAt": "2026-12-31T08:11:04.000Z",
-        "category": "business",
-        "zone": "us"
-      },
-      {
         "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
         "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -536,17 +547,6 @@
         },
         "description": "Questions are being raised about Britain's energy security and the system's increasing cost.",
         "publishedAt": "2026-12-31T00:07:05.000Z",
-        "category": "business",
-        "zone": "us"
-      },
-      {
-        "title": "Household energy bills forecast to fall in spring - but by just 1%",
-        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-        "publishedAt": "2026-12-31T09:21:59.000Z",
         "category": "business",
         "zone": "us"
       }
@@ -555,6 +555,28 @@
   "business_gb": {
     "articles": [
       {
+        "title": "Middle East conflict likely to renew pressure on energy prices",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+        "publishedAt": "2027-01-02T17:40:10.000Z",
+        "category": "business",
+        "zone": "gb"
+      },
+      {
+        "title": "How Pepsi lost its fizz in the soda wars",
+        "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+        "publishedAt": "2027-01-02T01:07:52.000Z",
+        "category": "business",
+        "zone": "gb"
+      },
+      {
         "title": "Energy bills rise for millions as price cap jumps by 26%",
         "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -610,17 +632,6 @@
         "zone": "gb"
       },
       {
-        "title": "Bet365 boss gets £276m payout but profits fall",
-        "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-        "publishedAt": "2026-12-31T08:11:04.000Z",
-        "category": "business",
-        "zone": "gb"
-      },
-      {
         "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
         "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -628,17 +639,6 @@
         },
         "description": "Questions are being raised about Britain's energy security and the system's increasing cost.",
         "publishedAt": "2026-12-31T00:07:05.000Z",
-        "category": "business",
-        "zone": "gb"
-      },
-      {
-        "title": "Household energy bills forecast to fall in spring - but by just 1%",
-        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-        "publishedAt": "2026-12-31T09:21:59.000Z",
         "category": "business",
         "zone": "gb"
       }
@@ -647,6 +647,28 @@
   "business_in": {
     "articles": [
       {
+        "title": "Middle East conflict likely to renew pressure on energy prices",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+        "publishedAt": "2027-01-02T17:40:10.000Z",
+        "category": "business",
+        "zone": "in"
+      },
+      {
+        "title": "How Pepsi lost its fizz in the soda wars",
+        "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+        "publishedAt": "2027-01-02T01:07:52.000Z",
+        "category": "business",
+        "zone": "in"
+      },
+      {
         "title": "Energy bills rise for millions as price cap jumps by 26%",
         "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -702,17 +724,6 @@
         "zone": "in"
       },
       {
-        "title": "Bet365 boss gets £276m payout but profits fall",
-        "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-        "publishedAt": "2026-12-31T08:11:04.000Z",
-        "category": "business",
-        "zone": "in"
-      },
-      {
         "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
         "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -720,17 +731,6 @@
         },
         "description": "Questions are being raised about Britain's energy security and the system's increasing cost.",
         "publishedAt": "2026-12-31T00:07:05.000Z",
-        "category": "business",
-        "zone": "in"
-      },
-      {
-        "title": "Household energy bills forecast to fall in spring - but by just 1%",
-        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-        "publishedAt": "2026-12-31T09:21:59.000Z",
         "category": "business",
         "zone": "in"
       }
@@ -739,6 +739,28 @@
   "business_au": {
     "articles": [
       {
+        "title": "Middle East conflict likely to renew pressure on energy prices",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+        "publishedAt": "2027-01-02T17:40:10.000Z",
+        "category": "business",
+        "zone": "au"
+      },
+      {
+        "title": "How Pepsi lost its fizz in the soda wars",
+        "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+        "publishedAt": "2027-01-02T01:07:52.000Z",
+        "category": "business",
+        "zone": "au"
+      },
+      {
         "title": "Energy bills rise for millions as price cap jumps by 26%",
         "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -794,17 +816,6 @@
         "zone": "au"
       },
       {
-        "title": "Bet365 boss gets £276m payout but profits fall",
-        "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-        "publishedAt": "2026-12-31T08:11:04.000Z",
-        "category": "business",
-        "zone": "au"
-      },
-      {
         "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
         "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -812,17 +823,6 @@
         },
         "description": "Questions are being raised about Britain's energy security and the system's increasing cost.",
         "publishedAt": "2026-12-31T00:07:05.000Z",
-        "category": "business",
-        "zone": "au"
-      },
-      {
-        "title": "Household energy bills forecast to fall in spring - but by just 1%",
-        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-        "publishedAt": "2026-12-31T09:21:59.000Z",
         "category": "business",
         "zone": "au"
       }
@@ -831,6 +831,28 @@
   "business_ca": {
     "articles": [
       {
+        "title": "Middle East conflict likely to renew pressure on energy prices",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+        "publishedAt": "2027-01-02T17:40:10.000Z",
+        "category": "business",
+        "zone": "ca"
+      },
+      {
+        "title": "How Pepsi lost its fizz in the soda wars",
+        "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+        "publishedAt": "2027-01-02T01:07:52.000Z",
+        "category": "business",
+        "zone": "ca"
+      },
+      {
         "title": "Energy bills rise for millions as price cap jumps by 26%",
         "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -886,17 +908,6 @@
         "zone": "ca"
       },
       {
-        "title": "Bet365 boss gets £276m payout but profits fall",
-        "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-        "publishedAt": "2026-12-31T08:11:04.000Z",
-        "category": "business",
-        "zone": "ca"
-      },
-      {
         "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
         "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
         "source": {
@@ -904,17 +915,6 @@
         },
         "description": "Questions are being raised about Britain's energy security and the system's increasing cost.",
         "publishedAt": "2026-12-31T00:07:05.000Z",
-        "category": "business",
-        "zone": "ca"
-      },
-      {
-        "title": "Household energy bills forecast to fall in spring - but by just 1%",
-        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-        "publishedAt": "2026-12-31T09:21:59.000Z",
         "category": "business",
         "zone": "ca"
       }
@@ -1849,7 +1849,7 @@
           "name": "RSS Feed"
         },
         "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "publishedAt": "2027-01-02T11:21:44.000Z",
         "category": "science",
         "zone": "us"
       },
@@ -1887,7 +1887,7 @@
         "zone": "us"
       },
       {
-        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
         "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
@@ -1941,7 +1941,7 @@
           "name": "RSS Feed"
         },
         "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "publishedAt": "2027-01-02T11:21:44.000Z",
         "category": "science",
         "zone": "gb"
       },
@@ -1979,7 +1979,7 @@
         "zone": "gb"
       },
       {
-        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
         "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
@@ -2033,7 +2033,7 @@
           "name": "RSS Feed"
         },
         "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "publishedAt": "2027-01-02T11:21:44.000Z",
         "category": "science",
         "zone": "in"
       },
@@ -2071,7 +2071,7 @@
         "zone": "in"
       },
       {
-        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
         "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
@@ -2125,7 +2125,7 @@
           "name": "RSS Feed"
         },
         "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "publishedAt": "2027-01-02T11:21:44.000Z",
         "category": "science",
         "zone": "au"
       },
@@ -2163,7 +2163,7 @@
         "zone": "au"
       },
       {
-        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
         "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
@@ -2217,7 +2217,7 @@
           "name": "RSS Feed"
         },
         "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-        "publishedAt": "2027-01-02T07:05:48.000Z",
+        "publishedAt": "2027-01-02T11:21:44.000Z",
         "category": "science",
         "zone": "ca"
       },
@@ -2255,7 +2255,7 @@
         "zone": "ca"
       },
       {
-        "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+        "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
         "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
@@ -2303,57 +2303,24 @@
   "sports_us": {
     "articles": [
       {
-        "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+        "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-        "publishedAt": "2027-01-01T23:51:39.000Z",
+        "description": "Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?",
+        "publishedAt": "2027-01-02T16:55:06.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "My family received death threats - Calvert-Lewin",
-        "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+        "title": "Brook is not scared of high pace, says Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-        "publishedAt": "2027-01-01T23:00:55.000Z",
-        "category": "sports",
-        "zone": "us"
-      },
-      {
-        "title": "Littler to face Humphries in titanic semi-final tie",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-        "publishedAt": "2027-01-02T00:03:42.000Z",
-        "category": "sports",
-        "zone": "us"
-      },
-      {
-        "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
-        "publishedAt": "2027-01-02T06:33:31.000Z",
-        "category": "sports",
-        "zone": "us"
-      },
-      {
-        "title": "The sidearm men - meet England's secret weapons",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
-        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "description": "Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.",
+        "publishedAt": "2027-01-02T15:47:06.000Z",
         "category": "sports",
         "zone": "us"
       },
@@ -2369,24 +2336,57 @@
         "zone": "us"
       },
       {
-        "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+        "title": "New year but same defensive issues as Man Utd bring up a half century",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
-        "publishedAt": "2027-01-02T09:26:07.000Z",
+        "description": "Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.",
+        "publishedAt": "2027-01-02T16:45:54.000Z",
         "category": "sports",
         "zone": "us"
       },
       {
-        "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+        "title": "Littler 'might not' play in 2027 Premier League",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-        "publishedAt": "2027-01-01T19:08:26.000Z",
+        "description": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
+        "publishedAt": "2027-01-02T07:59:25.000Z",
+        "category": "sports",
+        "zone": "us"
+      },
+      {
+        "title": "The sidearm men - meet England's secret weapons",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "category": "sports",
+        "zone": "us"
+      },
+      {
+        "title": "Who shone on landmark day and who was rusty? Brighton v Man Utd ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
+        "publishedAt": "2027-01-02T14:28:09.000Z",
+        "category": "sports",
+        "zone": "us"
+      },
+      {
+        "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Liverpool manager Andoni Iraola praises the impact of teenager Trey Nyoni, who came off the bench to score in a 2-1 win over Coventry City at Anfield in the Premier League.",
+        "publishedAt": "2027-01-02T17:26:11.000Z",
         "category": "sports",
         "zone": "us"
       }
@@ -2395,57 +2395,24 @@
   "sports_gb": {
     "articles": [
       {
-        "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+        "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-        "publishedAt": "2027-01-01T23:51:39.000Z",
+        "description": "Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?",
+        "publishedAt": "2027-01-02T16:55:06.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "My family received death threats - Calvert-Lewin",
-        "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+        "title": "Brook is not scared of high pace, says Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-        "publishedAt": "2027-01-01T23:00:55.000Z",
-        "category": "sports",
-        "zone": "gb"
-      },
-      {
-        "title": "Littler to face Humphries in titanic semi-final tie",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-        "publishedAt": "2027-01-02T00:03:42.000Z",
-        "category": "sports",
-        "zone": "gb"
-      },
-      {
-        "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
-        "publishedAt": "2027-01-02T06:33:31.000Z",
-        "category": "sports",
-        "zone": "gb"
-      },
-      {
-        "title": "The sidearm men - meet England's secret weapons",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
-        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "description": "Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.",
+        "publishedAt": "2027-01-02T15:47:06.000Z",
         "category": "sports",
         "zone": "gb"
       },
@@ -2461,24 +2428,57 @@
         "zone": "gb"
       },
       {
-        "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+        "title": "New year but same defensive issues as Man Utd bring up a half century",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
-        "publishedAt": "2027-01-02T09:26:07.000Z",
+        "description": "Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.",
+        "publishedAt": "2027-01-02T16:45:54.000Z",
         "category": "sports",
         "zone": "gb"
       },
       {
-        "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+        "title": "Littler 'might not' play in 2027 Premier League",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-        "publishedAt": "2027-01-01T19:08:26.000Z",
+        "description": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
+        "publishedAt": "2027-01-02T07:59:25.000Z",
+        "category": "sports",
+        "zone": "gb"
+      },
+      {
+        "title": "The sidearm men - meet England's secret weapons",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "category": "sports",
+        "zone": "gb"
+      },
+      {
+        "title": "Who shone on landmark day and who was rusty? Brighton v Man Utd ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
+        "publishedAt": "2027-01-02T14:28:09.000Z",
+        "category": "sports",
+        "zone": "gb"
+      },
+      {
+        "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Liverpool manager Andoni Iraola praises the impact of teenager Trey Nyoni, who came off the bench to score in a 2-1 win over Coventry City at Anfield in the Premier League.",
+        "publishedAt": "2027-01-02T17:26:11.000Z",
         "category": "sports",
         "zone": "gb"
       }
@@ -2487,57 +2487,24 @@
   "sports_in": {
     "articles": [
       {
-        "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+        "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-        "publishedAt": "2027-01-01T23:51:39.000Z",
+        "description": "Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?",
+        "publishedAt": "2027-01-02T16:55:06.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "My family received death threats - Calvert-Lewin",
-        "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+        "title": "Brook is not scared of high pace, says Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-        "publishedAt": "2027-01-01T23:00:55.000Z",
-        "category": "sports",
-        "zone": "in"
-      },
-      {
-        "title": "Littler to face Humphries in titanic semi-final tie",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-        "publishedAt": "2027-01-02T00:03:42.000Z",
-        "category": "sports",
-        "zone": "in"
-      },
-      {
-        "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
-        "publishedAt": "2027-01-02T06:33:31.000Z",
-        "category": "sports",
-        "zone": "in"
-      },
-      {
-        "title": "The sidearm men - meet England's secret weapons",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
-        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "description": "Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.",
+        "publishedAt": "2027-01-02T15:47:06.000Z",
         "category": "sports",
         "zone": "in"
       },
@@ -2553,24 +2520,57 @@
         "zone": "in"
       },
       {
-        "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+        "title": "New year but same defensive issues as Man Utd bring up a half century",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
-        "publishedAt": "2027-01-02T09:26:07.000Z",
+        "description": "Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.",
+        "publishedAt": "2027-01-02T16:45:54.000Z",
         "category": "sports",
         "zone": "in"
       },
       {
-        "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+        "title": "Littler 'might not' play in 2027 Premier League",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-        "publishedAt": "2027-01-01T19:08:26.000Z",
+        "description": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
+        "publishedAt": "2027-01-02T07:59:25.000Z",
+        "category": "sports",
+        "zone": "in"
+      },
+      {
+        "title": "The sidearm men - meet England's secret weapons",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "category": "sports",
+        "zone": "in"
+      },
+      {
+        "title": "Who shone on landmark day and who was rusty? Brighton v Man Utd ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
+        "publishedAt": "2027-01-02T14:28:09.000Z",
+        "category": "sports",
+        "zone": "in"
+      },
+      {
+        "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Liverpool manager Andoni Iraola praises the impact of teenager Trey Nyoni, who came off the bench to score in a 2-1 win over Coventry City at Anfield in the Premier League.",
+        "publishedAt": "2027-01-02T17:26:11.000Z",
         "category": "sports",
         "zone": "in"
       }
@@ -2579,57 +2579,24 @@
   "sports_au": {
     "articles": [
       {
-        "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+        "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-        "publishedAt": "2027-01-01T23:51:39.000Z",
+        "description": "Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?",
+        "publishedAt": "2027-01-02T16:55:06.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "My family received death threats - Calvert-Lewin",
-        "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+        "title": "Brook is not scared of high pace, says Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-        "publishedAt": "2027-01-01T23:00:55.000Z",
-        "category": "sports",
-        "zone": "au"
-      },
-      {
-        "title": "Littler to face Humphries in titanic semi-final tie",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-        "publishedAt": "2027-01-02T00:03:42.000Z",
-        "category": "sports",
-        "zone": "au"
-      },
-      {
-        "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
-        "publishedAt": "2027-01-02T06:33:31.000Z",
-        "category": "sports",
-        "zone": "au"
-      },
-      {
-        "title": "The sidearm men - meet England's secret weapons",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
-        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "description": "Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.",
+        "publishedAt": "2027-01-02T15:47:06.000Z",
         "category": "sports",
         "zone": "au"
       },
@@ -2645,24 +2612,57 @@
         "zone": "au"
       },
       {
-        "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+        "title": "New year but same defensive issues as Man Utd bring up a half century",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
-        "publishedAt": "2027-01-02T09:26:07.000Z",
+        "description": "Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.",
+        "publishedAt": "2027-01-02T16:45:54.000Z",
         "category": "sports",
         "zone": "au"
       },
       {
-        "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+        "title": "Littler 'might not' play in 2027 Premier League",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-        "publishedAt": "2027-01-01T19:08:26.000Z",
+        "description": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
+        "publishedAt": "2027-01-02T07:59:25.000Z",
+        "category": "sports",
+        "zone": "au"
+      },
+      {
+        "title": "The sidearm men - meet England's secret weapons",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "category": "sports",
+        "zone": "au"
+      },
+      {
+        "title": "Who shone on landmark day and who was rusty? Brighton v Man Utd ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
+        "publishedAt": "2027-01-02T14:28:09.000Z",
+        "category": "sports",
+        "zone": "au"
+      },
+      {
+        "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Liverpool manager Andoni Iraola praises the impact of teenager Trey Nyoni, who came off the bench to score in a 2-1 win over Coventry City at Anfield in the Premier League.",
+        "publishedAt": "2027-01-02T17:26:11.000Z",
         "category": "sports",
         "zone": "au"
       }
@@ -2671,57 +2671,24 @@
   "sports_ca": {
     "articles": [
       {
-        "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+        "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-        "publishedAt": "2027-01-01T23:51:39.000Z",
+        "description": "Brighton's emphatic 4-2 win over Manchester United took them second in the Premier League. Will they challenge for the title?",
+        "publishedAt": "2027-01-02T16:55:06.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "My family received death threats - Calvert-Lewin",
-        "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+        "title": "Brook is not scared of high pace, says Root",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-        "publishedAt": "2027-01-01T23:00:55.000Z",
-        "category": "sports",
-        "zone": "ca"
-      },
-      {
-        "title": "Littler to face Humphries in titanic semi-final tie",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-        "publishedAt": "2027-01-02T00:03:42.000Z",
-        "category": "sports",
-        "zone": "ca"
-      },
-      {
-        "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
-        "publishedAt": "2027-01-02T06:33:31.000Z",
-        "category": "sports",
-        "zone": "ca"
-      },
-      {
-        "title": "The sidearm men - meet England's secret weapons",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
-        "source": {
-          "name": "RSS Feed"
-        },
-        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
-        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "description": "Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.",
+        "publishedAt": "2027-01-02T15:47:06.000Z",
         "category": "sports",
         "zone": "ca"
       },
@@ -2737,24 +2704,57 @@
         "zone": "ca"
       },
       {
-        "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+        "title": "New year but same defensive issues as Man Utd bring up a half century",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c50mmr7dnz99o?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
-        "publishedAt": "2027-01-02T09:26:07.000Z",
+        "description": "Manchester United head coach Mauricio Pochettino says he needs new signings who can stay fit after losing three defenders to injury in the 24 hours before his side's 4-2 defeat at Brighton.",
+        "publishedAt": "2027-01-02T16:45:54.000Z",
         "category": "sports",
         "zone": "ca"
       },
       {
-        "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+        "title": "Littler 'might not' play in 2027 Premier League",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
         "source": {
           "name": "RSS Feed"
         },
-        "description": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-        "publishedAt": "2027-01-01T19:08:26.000Z",
+        "description": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
+        "publishedAt": "2027-01-02T07:59:25.000Z",
+        "category": "sports",
+        "zone": "ca"
+      },
+      {
+        "title": "The sidearm men - meet England's secret weapons",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+        "publishedAt": "2027-01-02T06:41:20.000Z",
+        "category": "sports",
+        "zone": "ca"
+      },
+      {
+        "title": "Who shone on landmark day and who was rusty? Brighton v Man Utd ratings",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
+        "publishedAt": "2027-01-02T14:28:09.000Z",
+        "category": "sports",
+        "zone": "ca"
+      },
+      {
+        "title": "Nyoni gave Liverpool 'rhythm and control' - Iraola",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cv622dpe02y9o?at_medium=RSS&at_campaign=rss",
+        "source": {
+          "name": "RSS Feed"
+        },
+        "description": "Liverpool manager Andoni Iraola praises the impact of teenager Trey Nyoni, who came off the bench to score in a 2-1 win over Coventry City at Anfield in the Premier League.",
+        "publishedAt": "2027-01-02T17:26:11.000Z",
         "category": "sports",
         "zone": "ca"
       }
